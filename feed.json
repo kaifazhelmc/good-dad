@@ -1,6 +1,47 @@
 {
- "updatedAt": "2026-11-29 19:55",
+ "updatedAt": "2026-11-30 07:55",
  "threads": [
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "author": "ginnybaby.zzz",
+   "stage": "n0",
+   "summary": "整理5S安撫法：包裹、側抱、吸吮、輕搖、噓聲白噪音，睡覺時仍要仰睡。",
+   "url": "https://www.threads.com/@ginnybaby.zzz/post/DE6z6ifT9Pu",
+   "why": "五招背起來，半夜換爸爸上場哄寶寶。"
+  },
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "author": "ginnybaby.zzz",
+   "stage": "n0",
+   "summary": "睡眠顧問教新生兒適應嬰兒床：房間保持昏暗、白天餵飽、清醒時短暫練習躺床。",
+   "url": "https://www.threads.com/@ginnybaby.zzz/post/DIdOddjTuRJ",
+   "why": "哄睡卡關時先放回安全的床，自己冷靜一下也沒關係。"
+  },
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "author": "mika_ontheroad",
+   "stage": "pre",
+   "summary": "網友好奇一切健康時，為何台灣醫師常在足月後建議催生，留言分享各種說法。",
+   "url": "https://www.threads.com/@mika_ontheroad/post/C7LmY-fsdg9",
+   "why": "先了解催生理由，產檢時能和老婆一起問醫師。"
+  },
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "author": "yooszoesooy",
+   "stage": "pre",
+   "summary": "媽媽原本簽了臍帶血保存，考量效益未定又昂貴而取消，把預算改投寶寶保險。",
+   "url": "https://www.threads.com/@yooszoesooy/post/C4_LQkOBHdt",
+   "why": "臍帶血要不要存，夫妻先把預算和優先順序談好。"
+  },
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "author": "gynweijiun",
+   "stage": "pre",
+   "summary": "婦產科醫師記錄一次產後大出血搶救，提醒胎盤娩出後的時段最不能鬆懈。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@gynweijiun/post/DZbtXmJATGh",
+   "why": "寶寶出生後也要留意老婆狀況，有異狀馬上叫護理師。"
+  },
   {
    "addedAt": "2026-11-29T19:55:00+08:00",
    "author": "itsijs",
@@ -3072,6 +3113,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "stage": "n0",
+   "summary": "親子板媽媽發文覺得自己好像有產後憂鬱。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/255528611",
+   "why": "多留意老婆情緒變化，必要時陪她就醫。"
+  },
+  {
    "addedAt": "2026-11-29T19:55:00+08:00",
    "stage": "n0",
    "summary": "親子板媽媽詢問有沒有人從長期產後憂鬱中康復。",
@@ -3843,6 +3892,24 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "channel": "儷生衛教師",
+   "note": "衛教師示範安撫",
+   "stage": "n0",
+   "thumb": "thumbs/pNGDK8hxZps.jpg",
+   "title": "必學嬰兒5S安撫技巧",
+   "url": "https://www.youtube.com/watch?v=pNGDK8hxZps"
+  },
+  {
+   "addedAt": "2026-11-30T07:55:00+08:00",
+   "channel": "黃瑽寧醫師健康講堂",
+   "note": "5S安撫哭鬧",
+   "stage": "n0",
+   "thumb": "thumbs/oDSSpCQlQ3g.jpg",
+   "title": "寶寶無故哭不停？腸絞痛與5S安撫",
+   "url": "https://www.youtube.com/watch?v=oDSSpCQlQ3g"
+  },
   {
    "addedAt": "2026-11-29T19:55:00+08:00",
    "channel": "捷思身心醫學診所",
