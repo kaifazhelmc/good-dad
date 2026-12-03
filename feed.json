@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-01 07:54",
+ "updatedAt": "2026-12-04 07:54",
  "threads": [
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "author": "c_ray17feb",
+   "stage": "n0",
+   "summary": "網友發問：寶寶辦完出生登記，是不是當天就會拿到身分證字號？",
+   "url": "https://www.threads.com/@c_ray17feb/post/C_fOdjyNtgt",
+   "why": "報戶口多半是爸爸跑，先搞懂流程。"
+  },
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "author": "ynrg891021",
+   "stage": "pre",
+   "summary": "36週寶寶體重偏小，醫師提到可能催生出來養，媽媽詢問大家的催生經驗。",
+   "url": "https://www.threads.com/@ynrg891021/post/C42QyvsygYq",
+   "why": "先了解催生可能的情況，產檢時一起問醫師。"
+  },
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "author": "iambellakang_",
+   "stage": "n0",
+   "summary": "媽媽想把睡前流程改成先餵奶再洗澡，擔心洗澡時溢奶、打嗝，請教大家順序。",
+   "url": "https://www.threads.com/@iambellakang_/post/C9TbnbiNkk9",
+   "why": "洗澡常是爸爸負責，先想好和餵奶的順序。"
+  },
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "author": "graciemonmon",
+   "stage": "n0",
+   "summary": "過來人媽媽提醒新生兒本來就要少量多餐，不必急著訓練睡過夜，別被他人經驗影響。",
+   "url": "https://www.threads.com/@graciemonmon/post/DBycn07T4g8",
+   "why": "有人比較睡過夜時，幫老婆擋掉壓力。"
+  },
   {
    "addedAt": "2026-12-01T08:05:00+08:00",
    "author": "yun.orange_",
@@ -3198,6 +3230,20 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "stage": "pre",
+   "summary": "媽媽分享自然產費用、月中與第一次生產的心得。",
+   "url": "https://www.dcard.tw/f/parentchild/p/256526391",
+   "why": "預估生產與月中花費的參考。"
+  },
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "stage": "pre",
+   "summary": "新手爸爸整理陪產進產房與住院時的參考心得。",
+   "url": "https://www.dcard.tw/f/parentchild/p/258911656",
+   "why": "同為爸爸的視角，陪產前先看一遍。"
+  },
+  {
    "addedAt": "2026-12-01T08:05:00+08:00",
    "stage": "pre",
    "summary": "媽媽分享在台北長庚產檢、自然產的經驗與費用。",
@@ -3991,6 +4037,15 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-04T07:58:00+08:00",
+   "channel": "台東基督教醫院",
+   "note": "安全睡眠守則",
+   "stage": "n0",
+   "thumb": "thumbs/PmXKN1reB44.jpg",
+   "title": "嬰兒猝死症衛教講座",
+   "url": "https://www.youtube.com/watch?v=PmXKN1reB44"
+  },
   {
    "addedAt": "2026-12-01T08:05:00+08:00",
    "channel": "臺大醫院",
