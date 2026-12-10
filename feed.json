@@ -1,6 +1,31 @@
 {
- "updatedAt": "2026-12-10 07:55",
+ "updatedAt": "2026-12-10 19:54",
  "threads": [
+  {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "author": "mol.labor",
+   "stage": "pre",
+   "summary": "勞動部說明今年起育嬰留停可按日申請，孩子生病或停課時能彈性請。",
+   "url": "https://www.threads.com/@mol.labor/post/DXqipPzDwba",
+   "why": "爸爸也能請，原則上提前5天提出。"
+  },
+  {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "author": "naph.naphy",
+   "stage": "pre",
+   "summary": "陪產員提醒產前手擠的初乳要標註日期、時間、姓名和量。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@naph.naphy/post/DOGsRnHkg4r",
+   "why": "幫老婆貼好標籤，帶去醫院才能用。"
+  },
+  {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "author": "chinatimessocial",
+   "stage": "pre",
+   "summary": "政院通過軍公教育嬰津貼新制：雙親都領滿6個月，可各再多領3個月。",
+   "url": "https://www.threads.com/@chinatimessocial/post/DaB0BlSDZlE",
+   "why": "和老婆一起排留停，能多領津貼。"
+  },
   {
    "addedAt": "2026-12-10T07:55:00+08:00",
    "author": "10_61p",
@@ -3703,6 +3728,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "stage": "n0",
+   "summary": "心情板文章談產後憂鬱，媽媽和爸爸都可能遇到。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/mood/p/261844434",
+   "why": "留意兩人情緒，有狀況及早求助。"
+  },
+  {
    "addedAt": "2026-12-10T07:55:00+08:00",
    "stage": "n0",
    "summary": "爸媽詢問剛離開月子中心的新生兒該怎麼哄睡。",
@@ -4620,6 +4653,25 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "channel": "訊聯線上媽媽教室",
+   "note": "認識產前憂鬱",
+   "stage": "pre",
+   "thumb": "thumbs/hIaa26Q8zVQ.jpg",
+   "title": "老公怎麼看都不順眼，是產前憂鬱症嗎？",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=hIaa26Q8zVQ"
+  },
+  {
+   "addedAt": "2026-12-10T20:00:00+08:00",
+   "channel": "YouTube",
+   "note": "臍帶護理步驟",
+   "stage": "n0",
+   "thumb": "thumbs/kCPGhst0E4Q.jpg",
+   "title": "媽咪教室：新生兒臍帶護理",
+   "url": "https://www.youtube.com/watch?v=kCPGhst0E4Q"
+  },
   {
    "addedAt": "2026-12-10T07:55:00+08:00",
    "channel": "YouTube",
