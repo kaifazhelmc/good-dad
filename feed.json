@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-11 19:54",
+ "updatedAt": "2026-12-12 07:53",
  "threads": [
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "author": "dr_jaden777",
+   "stage": "n0",
+   "summary": "醫師提醒三個月以下嬰兒發燒，或有呼吸困難、精神差、脫水，要盡快就醫。",
+   "url": "https://www.threads.com/@dr_jaden777/post/Da-XtdJGBmz",
+   "why": "嫩嬰一發燒就直接帶去看醫生，不要觀望。"
+  },
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "author": "abb__711",
+   "stage": "pre",
+   "summary": "二寶媽分享待產包清單，分證件、日用品、寶寶用品三類，一目了然。",
+   "url": "https://www.threads.com/@abb__711/post/DUky8u_Elcm",
+   "why": "照三類逐項打勾，出門前爸爸也能自己檢查。"
+  },
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "author": "lovebabyfloat2015",
+   "stage": "n0",
+   "summary": "說明髖關節發育不良越早發現越好治，平時抱、包都要讓寶寶腿呈M字。",
+   "url": "https://www.threads.com/@lovebabyfloat2015/post/DVvoDGQoBUh",
+   "why": "包巾別把腿綁直，健兒門診記得檢查髖關節。"
+  },
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "author": "bluepigeon0810",
+   "stage": "n0",
+   "summary": "兒科醫師幽默解說新生兒的微笑、抓握與驚嚇反射，都是發育正常的表現。",
+   "url": "https://www.threads.com/@bluepigeon0810/post/DSbqIeFiXy1",
+   "why": "寶寶突然一抖別慌，先認識這些正常反射。"
+  },
   {
    "addedAt": "2026-12-11T19:55:00+08:00",
    "author": "ningning.2396",
@@ -3804,6 +3836,20 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "stage": "pre",
+   "summary": "新手爸寫給準備或考慮催生的爸爸們的經驗參考。",
+   "url": "https://www.dcard.tw/f/parentchild/p/258861178",
+   "why": "萬一要催生，先看過來人爸爸怎麼陪。"
+  },
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "stage": "pre",
+   "summary": "親子板媽媽分享自然產的過程與心得。",
+   "url": "https://www.dcard.tw/f/parentchild/p/259150155",
+   "why": "先了解產程，在產房比較不會手足無措。"
+  },
+  {
    "addedAt": "2026-12-11T19:55:00+08:00",
    "stage": "n0",
    "summary": "媽媽分享住完嘉禾月中、出關後的心得。",
@@ -4744,6 +4790,24 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "channel": "澄清綜合醫院中港分院",
+   "note": "自然產或剖腹",
+   "stage": "pre",
+   "thumb": "thumbs/Yh89Yi7GEn8.jpg",
+   "title": "婦產科醫師談生產方式選擇",
+   "url": "https://www.youtube.com/watch?v=Yh89Yi7GEn8"
+  },
+  {
+   "addedAt": "2026-12-12T07:53:00+08:00",
+   "channel": "禾馨醫療",
+   "note": "嬰兒發燒處理",
+   "stage": "n0",
+   "thumb": "thumbs/iEXSEwqmsWE.jpg",
+   "title": "寶寶發燒該就醫嗎？如何降溫？（0-1歲）",
+   "url": "https://www.youtube.com/watch?v=iEXSEwqmsWE"
+  },
   {
    "addedAt": "2026-12-11T19:55:00+08:00",
    "channel": "禾馨醫療",
