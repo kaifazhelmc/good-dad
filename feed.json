@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-11 07:54",
+ "updatedAt": "2026-12-11 19:54",
  "threads": [
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "author": "ningning.2396",
+   "stage": "pre",
+   "summary": "寶寶早產住院，媽媽取消月中改訂月子餐在家休養，偶爾會有點小憂鬱。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@ningning.2396/post/DBJ07SHTkZG",
+   "why": "在家坐月子時，多留意老婆的情緒起伏。"
+  },
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "author": "chiao_ni17",
+   "stage": "n0",
+   "summary": "剖腹媽媽產後第二天就嚴重脹奶，詢問直接退奶的方式，也不想被母乳綁架。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@chiao_ni17/post/C-aM-cFSJbZ",
+   "why": "餵不餵母乳是她的選擇，爸爸要挺她。"
+  },
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "author": "haileewang_paint",
+   "stage": "n0",
+   "summary": "剖腹媽媽產後4–5天才開始親餵，磨合一陣子後順利全親餵，建議找泌乳顧問。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@haileewang_paint/post/C76pECqvRUI",
+   "why": "親餵卡關時，幫老婆預約泌乳顧問最實在。"
+  },
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "author": "vicky_dietitian",
+   "stage": "n0",
+   "summary": "新手媽媽說石頭奶痛到不行，手擠效果有限，最有效的還是讓寶寶多吸。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@vicky_dietitian/post/C97lLfMy2vZ",
+   "why": "脹奶期多幫忙抱寶寶去喝，讓老婆少受罪。"
+  },
   {
    "addedAt": "2026-12-11T07:55:00+08:00",
    "author": "dr.growthup",
@@ -3768,6 +3804,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "stage": "n0",
+   "summary": "媽媽分享住完嘉禾月中、出關後的心得。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/261516575",
+   "why": "了解出月中後的心情，回家銜接更順。"
+  },
+  {
    "addedAt": "2026-12-11T07:55:00+08:00",
    "stage": "pre",
    "summary": "親子板討論待產包與新生兒用品要準備哪些。",
@@ -4700,6 +4744,25 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "channel": "禾馨醫療",
+   "note": "漲奶與斜頸照護",
+   "stage": "n0",
+   "thumb": "thumbs/CIXAbFDbgb4.jpg",
+   "title": "物理治療師的一天：舒緩漲奶、疏通乳腺",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=CIXAbFDbgb4"
+  },
+  {
+   "addedAt": "2026-12-11T19:55:00+08:00",
+   "channel": "YouTube",
+   "note": "包巾別包太緊",
+   "stage": "n0",
+   "thumb": "thumbs/6QF_LLMDyaE.jpg",
+   "title": "一次看懂新生兒包巾",
+   "url": "https://www.youtube.com/watch?v=6QF_LLMDyaE"
+  },
   {
    "addedAt": "2026-12-11T07:55:00+08:00",
    "channel": "健康醫典通",
