@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-14 19:54",
+ "updatedAt": "2026-12-15 07:59",
  "threads": [
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "author": "meigu28",
+   "stage": "n0",
+   "summary": "媽媽分享寶寶出院前聽力篩檢沒通過、被安排轉診，向其他家長詢問經驗。",
+   "url": "https://www.threads.com/@meigu28/post/C_m5bVzvsU1",
+   "why": "篩檢沒過先別慌，記下轉診時間陪老婆帶寶寶複檢。"
+  },
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "author": "lovebabyfloat2015",
+   "stage": "n0",
+   "summary": "寶寶大便時憋紅臉、用力哭，解出來卻是軟便，多半是排便協調還沒成熟，不算便秘。",
+   "url": "https://www.threads.com/@lovebabyfloat2015/post/DWLE5P-oAHW",
+   "why": "看到寶寶用力別慌，也別自己餵水，先看便便軟硬。"
+  },
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "author": "ddnotebook",
+   "stage": "n0",
+   "summary": "寶寶邊喝奶邊大便或喝完就大，是正常的胃結腸反射，便便顏色正常就好。",
+   "url": "https://www.threads.com/@ddnotebook/post/DWQHcW9kQwv",
+   "why": "餵完奶順手備好尿布，換完再拍嗝。"
+  },
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "author": "ginnybaby.zzz",
+   "stage": "pre",
+   "summary": "睡眠顧問提醒嬰兒床要淨空：不放枕頭、厚被和床圍，仰睡最安全。",
+   "url": "https://www.threads.com/@ginnybaby.zzz/post/DY4wFujE-LF",
+   "why": "阿布的床現在就布置好，玩偶枕頭全撤掉。"
+  },
   {
    "addedAt": "2026-12-14T19:55:00+08:00",
    "author": "cn3_rollyoureyes",
@@ -4021,6 +4053,13 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "stage": "pre",
+   "summary": "親子板整理出月子中心前該買齊的新生兒用品清單。",
+   "url": "https://www.dcard.tw/f/parentchild/p/261247174",
+   "why": "對照家裡缺什麼，趁阿布出生前補齊。"
+  },
+  {
    "addedAt": "2026-12-14T19:55:00+08:00",
    "stage": "n0",
    "summary": "親子板媽媽們討論產後荷爾蒙失衡時怎麼撐過來。",
@@ -5019,6 +5058,24 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "channel": "耕莘醫院",
+   "note": "出院前必學照顧",
+   "stage": "n0",
+   "thumb": "thumbs/3KXiwjiDGKo.jpg",
+   "title": "新生兒照顧注意事項（爸媽教室）",
+   "url": "https://www.youtube.com/watch?v=3KXiwjiDGKo"
+  },
+  {
+   "addedAt": "2026-12-15T07:59:00+08:00",
+   "channel": "博愛蕙馨醫院",
+   "note": "醫師談嬰兒照護",
+   "stage": "n0",
+   "thumb": "thumbs/RJZW70KUWUc.jpg",
+   "title": "新手爸媽不驚慌！嬰兒照護小知識",
+   "url": "https://www.youtube.com/watch?v=RJZW70KUWUc"
+  },
   {
    "addedAt": "2026-12-14T19:55:00+08:00",
    "channel": "媽媽好神",
