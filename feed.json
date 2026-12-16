@@ -1,6 +1,49 @@
 {
- "updatedAt": "2026-12-16 07:53",
+ "updatedAt": "2026-12-16 19:56",
  "threads": [
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "author": "noname_rinhuang",
+   "stage": "n0",
+   "summary": "媽媽說女兒剛出生時喝母奶消化快，一兩小時就餓，幾乎沒時間睡。",
+   "url": "https://www.threads.com/@noname_rinhuang/post/DHK_lPFJ_-u",
+   "why": "餵奶以外的拍嗝、換尿布，爸爸可以全包"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "author": "kateshiahin",
+   "stage": "n0",
+   "summary": "媽媽回想孕期到哺乳期常沒來由想哭，直到孩子斷母奶後才覺得找回自己。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@kateshiahin/post/DS38fMdk34p",
+   "why": "低潮可能很久，多問多陪，必要時陪她就醫"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "author": "bichonfrise1017",
+   "stage": "n0",
+   "summary": "媽媽分享自費剖腹經驗：當天能坐床邊，隔天下床拔尿管，滿月後傷口幾乎無感。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@bichonfrise1017/post/DUykCADEjJi",
+   "why": "每人恢復速度不同，下床時記得在旁邊扶"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "author": "ice_u_1995",
+   "stage": "n0",
+   "summary": "過來人聊產後大量掉髮：是身體的正常機制，飲食均衡、多喝水，之後會長回來。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@ice_u_1995/post/DW5gaOBAEeH",
+   "why": "她看著排水孔難過時，先告訴她會長回來"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "author": "s5823850",
+   "stage": "pre",
+   "summary": "過來人提醒滿37週後要隨時留意產兆，胎動感覺不對就直接去醫院。",
+   "url": "https://www.threads.com/@s5823850/post/DXa9K_4CSNf",
+   "why": "預產期前後，證件和待產包放門口"
+  },
   {
    "addedAt": "2026-12-16T07:53:27+08:00",
    "author": "ginnybaby.zzz",
@@ -4120,6 +4163,29 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "stage": "n0",
+   "summary": "親子板討論夫妻之間怎麼分配育兒工作。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/256576949",
+   "why": "寶寶回家前，先和她談好誰顧哪一段"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "stage": "n0",
+   "summary": "親子板媽媽分享自己的母乳哺餵歷程。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/259051657",
+   "why": "先了解餵母乳的辛苦，才知道怎麼幫"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "stage": "pre",
+   "summary": "新手媽媽分享剖腹產的心得。",
+   "url": "https://www.dcard.tw/f/parentchild/p/260546832",
+   "why": "臨時改剖腹也有可能，先有心理準備"
+  },
+  {
    "addedAt": "2026-12-16T07:53:27+08:00",
    "stage": "n0",
    "summary": "親子板分享出生登記與各項補助一次辦理的資訊。",
@@ -5147,325 +5213,345 @@
  ],
  "videos": [
   {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "channel": "YouTube",
+   "note": "塞奶處理",
+   "stage": "n0",
+   "thumb": "thumbs/CvotBrsvzOs.jpg",
+   "title": "塞奶怎麼辦（毛心潔醫師）",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=CvotBrsvzOs"
+  },
+  {
+   "addedAt": "2026-12-16T19:56:00+08:00",
+   "channel": "YouTube",
+   "note": "惡露量怎麼看",
+   "stage": "n0",
+   "thumb": "thumbs/LxpsaDSYomo.jpg",
+   "title": "產後惡露篇",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=LxpsaDSYomo"
+  },
+  {
    "addedAt": "2026-12-16T07:53:27+08:00",
    "channel": "衛生福利部國民健康署",
    "note": "學照顧寶寶技巧",
    "stage": "n0",
+   "thumb": "thumbs/aKLTgFt3Ncs.jpg",
    "title": "親子同室系列3：甜蜜小屋",
-   "url": "https://www.youtube.com/watch?v=aKLTgFt3Ncs",
-   "thumb": "thumbs/aKLTgFt3Ncs.jpg"
+   "url": "https://www.youtube.com/watch?v=aKLTgFt3Ncs"
   },
   {
    "addedAt": "2026-12-16T07:53:27+08:00",
    "channel": "YouTube",
    "note": "體溫與穿衣包巾",
    "stage": "n0",
+   "thumb": "thumbs/pJrDJGS3DCI.jpg",
    "title": "新生兒體溫篇",
-   "url": "https://www.youtube.com/watch?v=pJrDJGS3DCI",
-   "thumb": "thumbs/pJrDJGS3DCI.jpg"
+   "url": "https://www.youtube.com/watch?v=pJrDJGS3DCI"
   },
   {
    "addedAt": "2026-12-15T19:55:00+08:00",
    "channel": "如意產後護理之家",
    "note": "產後怎麼吃",
    "stage": "n0",
+   "thumb": "thumbs/GhAZoWLvYFA.jpg",
    "title": "產後飲食須知",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=GhAZoWLvYFA",
-   "thumb": "thumbs/GhAZoWLvYFA.jpg"
+   "url": "https://www.youtube.com/watch?v=GhAZoWLvYFA"
   },
   {
    "addedAt": "2026-12-15T19:55:00+08:00",
    "channel": "禾馨醫療",
    "note": "麻醉科衛教減痛",
    "stage": "pre",
+   "thumb": "thumbs/b2Zyetf_o_U.jpg",
    "title": "減痛分娩必須知道的三件事（楊芝琳醫師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=b2Zyetf_o_U",
-   "thumb": "thumbs/b2Zyetf_o_U.jpg"
+   "url": "https://www.youtube.com/watch?v=b2Zyetf_o_U"
   },
   {
    "addedAt": "2026-12-15T07:59:00+08:00",
    "channel": "耕莘醫院",
    "note": "出院前必學照顧",
    "stage": "n0",
+   "thumb": "thumbs/3KXiwjiDGKo.jpg",
    "title": "新生兒照顧注意事項（爸媽教室）",
-   "url": "https://www.youtube.com/watch?v=3KXiwjiDGKo",
-   "thumb": "thumbs/3KXiwjiDGKo.jpg"
+   "url": "https://www.youtube.com/watch?v=3KXiwjiDGKo"
   },
   {
    "addedAt": "2026-12-15T07:59:00+08:00",
    "channel": "博愛蕙馨醫院",
    "note": "醫師談嬰兒照護",
    "stage": "n0",
+   "thumb": "thumbs/RJZW70KUWUc.jpg",
    "title": "新手爸媽不驚慌！嬰兒照護小知識",
-   "url": "https://www.youtube.com/watch?v=RJZW70KUWUc",
-   "thumb": "thumbs/RJZW70KUWUc.jpg"
+   "url": "https://www.youtube.com/watch?v=RJZW70KUWUc"
   },
   {
    "addedAt": "2026-12-14T19:55:00+08:00",
    "channel": "YouTube",
    "note": "產後照護須知",
    "stage": "pre",
+   "thumb": "thumbs/MCGRHu3sfHo.jpg",
    "title": "王醫師談產後須知九件事",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=MCGRHu3sfHo",
-   "thumb": "thumbs/MCGRHu3sfHo.jpg"
+   "url": "https://www.youtube.com/watch?v=MCGRHu3sfHo"
   },
   {
    "addedAt": "2026-12-14T19:55:00+08:00",
    "channel": "媽媽好神",
    "note": "辨識產後憂鬱",
    "stage": "n0",
+   "thumb": "thumbs/e3ta_oMLNQg.jpg",
    "title": "產後憂鬱有跡可循，媽媽也需情緒回診",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=e3ta_oMLNQg",
-   "thumb": "thumbs/e3ta_oMLNQg.jpg"
+   "url": "https://www.youtube.com/watch?v=e3ta_oMLNQg"
   },
   {
    "addedAt": "2026-12-13T19:55:00+08:00",
    "channel": "好孕工作室",
    "note": "產前放鬆不緊張",
    "stage": "pre",
+   "thumb": "thumbs/Pmn37wzMIEI.jpg",
    "title": "生產要放鬆，順順來不緊張",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=Pmn37wzMIEI",
-   "thumb": "thumbs/Pmn37wzMIEI.jpg"
+   "url": "https://www.youtube.com/watch?v=Pmn37wzMIEI"
   },
   {
    "addedAt": "2026-12-13T19:55:00+08:00",
    "channel": "YouTube",
    "note": "減少會陰撕裂",
    "stage": "pre",
+   "thumb": "thumbs/y29-m6K_WLM.jpg",
    "title": "緩解生產過程會陰撕裂傷",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=y29-m6K_WLM",
-   "thumb": "thumbs/y29-m6K_WLM.jpg"
+   "url": "https://www.youtube.com/watch?v=y29-m6K_WLM"
   },
   {
    "addedAt": "2026-12-13T07:55:00+08:00",
    "channel": "靖娟兒童安全文教基金會",
    "note": "安全洗澡步驟",
    "stage": "n0",
+   "thumb": "thumbs/vnlIqGkiLvM.jpg",
    "title": "靖娟教您如何幫寶寶洗澡",
-   "url": "https://www.youtube.com/watch?v=vnlIqGkiLvM",
-   "thumb": "thumbs/vnlIqGkiLvM.jpg"
+   "url": "https://www.youtube.com/watch?v=vnlIqGkiLvM"
   },
   {
    "addedAt": "2026-12-12T19:55:00+08:00",
    "channel": "凝聚物理治療中心",
    "note": "孕期腰痛運動",
    "stage": "pre",
+   "thumb": "thumbs/fY9Zj6GQnLw.jpg",
    "title": "三個復康運動解決孕期腰痛",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=fY9Zj6GQnLw",
-   "thumb": "thumbs/fY9Zj6GQnLw.jpg"
+   "url": "https://www.youtube.com/watch?v=fY9Zj6GQnLw"
   },
   {
    "addedAt": "2026-12-12T07:53:00+08:00",
    "channel": "澄清綜合醫院中港分院",
    "note": "自然產或剖腹",
    "stage": "pre",
+   "thumb": "thumbs/Yh89Yi7GEn8.jpg",
    "title": "婦產科醫師談生產方式選擇",
-   "url": "https://www.youtube.com/watch?v=Yh89Yi7GEn8",
-   "thumb": "thumbs/Yh89Yi7GEn8.jpg"
+   "url": "https://www.youtube.com/watch?v=Yh89Yi7GEn8"
   },
   {
    "addedAt": "2026-12-12T07:53:00+08:00",
    "channel": "禾馨醫療",
    "note": "嬰兒發燒處理",
    "stage": "n0",
+   "thumb": "thumbs/iEXSEwqmsWE.jpg",
    "title": "寶寶發燒該就醫嗎？如何降溫？（0-1歲）",
-   "url": "https://www.youtube.com/watch?v=iEXSEwqmsWE",
-   "thumb": "thumbs/iEXSEwqmsWE.jpg"
+   "url": "https://www.youtube.com/watch?v=iEXSEwqmsWE"
   },
   {
    "addedAt": "2026-12-11T19:55:00+08:00",
    "channel": "YouTube",
    "note": "包巾別包太緊",
    "stage": "n0",
+   "thumb": "thumbs/6QF_LLMDyaE.jpg",
    "title": "一次看懂新生兒包巾",
-   "url": "https://www.youtube.com/watch?v=6QF_LLMDyaE",
-   "thumb": "thumbs/6QF_LLMDyaE.jpg"
+   "url": "https://www.youtube.com/watch?v=6QF_LLMDyaE"
   },
   {
    "addedAt": "2026-12-11T19:55:00+08:00",
    "channel": "禾馨醫療",
    "note": "漲奶與斜頸照護",
    "stage": "n0",
+   "thumb": "thumbs/CIXAbFDbgb4.jpg",
    "title": "物理治療師的一天：舒緩漲奶、疏通乳腺",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=CIXAbFDbgb4",
-   "thumb": "thumbs/CIXAbFDbgb4.jpg"
+   "url": "https://www.youtube.com/watch?v=CIXAbFDbgb4"
   },
   {
    "addedAt": "2026-12-11T07:55:00+08:00",
    "channel": "健康醫典通",
    "note": "溢吐奶防窒息",
    "stage": "n0",
+   "thumb": "thumbs/i42WKdr6VUY.jpg",
    "title": "1歲以下常見猝死原因：溢吐奶窒息風險",
-   "url": "https://www.youtube.com/watch?v=i42WKdr6VUY",
-   "thumb": "thumbs/i42WKdr6VUY.jpg"
+   "url": "https://www.youtube.com/watch?v=i42WKdr6VUY"
   },
   {
    "addedAt": "2026-12-10T20:00:00+08:00",
    "channel": "訊聯線上媽媽教室",
    "note": "認識產前憂鬱",
    "stage": "pre",
+   "thumb": "thumbs/hIaa26Q8zVQ.jpg",
    "title": "老公怎麼看都不順眼，是產前憂鬱症嗎？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=hIaa26Q8zVQ",
-   "thumb": "thumbs/hIaa26Q8zVQ.jpg"
+   "url": "https://www.youtube.com/watch?v=hIaa26Q8zVQ"
   },
   {
    "addedAt": "2026-12-10T20:00:00+08:00",
    "channel": "YouTube",
    "note": "臍帶護理步驟",
    "stage": "n0",
+   "thumb": "thumbs/kCPGhst0E4Q.jpg",
    "title": "媽咪教室：新生兒臍帶護理",
-   "url": "https://www.youtube.com/watch?v=kCPGhst0E4Q",
-   "thumb": "thumbs/kCPGhst0E4Q.jpg"
+   "url": "https://www.youtube.com/watch?v=kCPGhst0E4Q"
   },
   {
    "addedAt": "2026-12-10T07:55:00+08:00",
    "channel": "YouTube",
    "note": "冬季RSV預防",
    "stage": "n0",
+   "thumb": "thumbs/rHcjcVETa98.jpg",
    "title": "如何預防RSV病毒？張弘洋醫師談關鍵",
-   "url": "https://www.youtube.com/watch?v=rHcjcVETa98",
-   "thumb": "thumbs/rHcjcVETa98.jpg"
+   "url": "https://www.youtube.com/watch?v=rHcjcVETa98"
   },
   {
    "addedAt": "2026-12-09T19:55:00+08:00",
    "channel": "耕莘醫院",
    "note": "護理師談產後與同室",
    "stage": "n0",
+   "thumb": "thumbs/EVGGgYHQPIc.jpg",
    "title": "產後護理指導：媽媽產後注意事項與新生兒照護",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=EVGGgYHQPIc",
-   "thumb": "thumbs/EVGGgYHQPIc.jpg"
+   "url": "https://www.youtube.com/watch?v=EVGGgYHQPIc"
   },
   {
    "addedAt": "2026-12-09T07:55:00+08:00",
    "channel": "YouTube",
    "note": "自然產準備",
    "stage": "pre",
+   "thumb": "thumbs/6ClwQ6oQQDM.jpg",
    "title": "王醫師教您自然順產",
-   "url": "https://www.youtube.com/watch?v=6ClwQ6oQQDM",
-   "thumb": "thumbs/6ClwQ6oQQDM.jpg"
+   "url": "https://www.youtube.com/watch?v=6ClwQ6oQQDM"
   },
   {
    "addedAt": "2026-12-08T19:55:00+08:00",
    "channel": "YouTube",
    "note": "塞奶應對方法",
    "stage": "n0",
+   "thumb": "thumbs/LL3T093G1_c.jpg",
    "title": "塞奶怕變乳腺炎？物理治療師教應對方法",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=LL3T093G1_c",
-   "thumb": "thumbs/LL3T093G1_c.jpg"
+   "url": "https://www.youtube.com/watch?v=LL3T093G1_c"
   },
   {
    "addedAt": "2026-12-08T07:55:00+08:00",
    "channel": "宏其婦幼醫院",
    "note": "認識胎動變化",
    "stage": "pre",
+   "thumb": "thumbs/mj2XhyeRB_w.jpg",
    "title": "胎動怎麼算？正常值與不同胎動的意義",
-   "url": "https://www.youtube.com/watch?v=mj2XhyeRB_w",
-   "thumb": "thumbs/mj2XhyeRB_w.jpg"
+   "url": "https://www.youtube.com/watch?v=mj2XhyeRB_w"
   },
   {
    "addedAt": "2026-12-07T19:55:00+08:00",
    "channel": "YouTube",
    "note": "黃疸觀察與照顧",
    "stage": "n0",
+   "thumb": "thumbs/tEy7ucRBt9I.jpg",
    "title": "寶寶有這些症狀是黃疸嗎？如何照顧",
-   "url": "https://www.youtube.com/watch?v=tEy7ucRBt9I",
-   "thumb": "thumbs/tEy7ucRBt9I.jpg"
+   "url": "https://www.youtube.com/watch?v=tEy7ucRBt9I"
   },
   {
    "addedAt": "2026-12-07T07:55:00+08:00",
    "channel": "黃瑽寧醫師健康講堂",
    "note": "紅屁屁根本預防",
    "stage": "n0",
+   "thumb": "thumbs/CkXk1Xgrt8c.jpg",
    "title": "從源頭戰勝難纏尿布疹",
-   "url": "https://www.youtube.com/watch?v=CkXk1Xgrt8c",
-   "thumb": "thumbs/CkXk1Xgrt8c.jpg"
+   "url": "https://www.youtube.com/watch?v=CkXk1Xgrt8c"
   },
   {
    "addedAt": "2026-12-06T19:55:00+08:00",
    "channel": "YouTube",
    "note": "陣痛時幫壓骨盆",
    "stage": "pre",
+   "thumb": "thumbs/GXdDsHPPAlE.jpg",
    "title": "臀部加壓按摩（Double Hip Squeeze）分娩準備",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=GXdDsHPPAlE",
-   "thumb": "thumbs/GXdDsHPPAlE.jpg"
+   "url": "https://www.youtube.com/watch?v=GXdDsHPPAlE"
   },
   {
    "addedAt": "2026-12-06T07:55:00+08:00",
    "channel": "慕之恬廊",
    "note": "洗澡換尿布示範",
    "stage": "n0",
+   "thumb": "thumbs/YSdpYlAdyzY.jpg",
    "title": "新生兒洗澡、護膚、換尿布第一次就上手",
-   "url": "https://www.youtube.com/watch?v=YSdpYlAdyzY",
-   "thumb": "thumbs/YSdpYlAdyzY.jpg"
+   "url": "https://www.youtube.com/watch?v=YSdpYlAdyzY"
   },
   {
    "addedAt": "2026-12-05T19:55:00+08:00",
    "channel": "YouTube",
    "note": "正確哺乳防脹奶",
    "stage": "n0",
+   "thumb": "thumbs/8I4KITeueXo.jpg",
    "title": "如何正確哺乳避免脹奶",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=8I4KITeueXo",
-   "thumb": "thumbs/8I4KITeueXo.jpg"
+   "url": "https://www.youtube.com/watch?v=8I4KITeueXo"
   },
   {
    "addedAt": "2026-12-05T19:55:00+08:00",
    "channel": "YouTube",
    "note": "孕期腰痠助眠",
    "stage": "pre",
+   "thumb": "thumbs/T1za20uuGfE.jpg",
    "title": "孕期腰痠背痛難眠！兩招舒緩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=T1za20uuGfE",
-   "thumb": "thumbs/T1za20uuGfE.jpg"
+   "url": "https://www.youtube.com/watch?v=T1za20uuGfE"
   },
   {
    "addedAt": "2026-12-05T07:55:00+08:00",
    "channel": "YouTube",
    "note": "催生常見迷思",
    "stage": "pre",
+   "thumb": "thumbs/Z-BvqQ0VGv8.jpg",
    "title": "催生不可怕！醫師破解催生迷思",
-   "url": "https://www.youtube.com/watch?v=Z-BvqQ0VGv8",
-   "thumb": "thumbs/Z-BvqQ0VGv8.jpg"
+   "url": "https://www.youtube.com/watch?v=Z-BvqQ0VGv8"
   },
   {
    "addedAt": "2026-12-04T19:55:00+08:00",
    "channel": "YouTube",
    "note": "產後傷口照護",
    "stage": "n0",
+   "thumb": "thumbs/13KrRgDxSOw.jpg",
    "title": "自然、剖腹大不同！產後傷口照護全攻略",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=13KrRgDxSOw",
-   "thumb": "thumbs/13KrRgDxSOw.jpg"
+   "url": "https://www.youtube.com/watch?v=13KrRgDxSOw"
   },
   {
    "addedAt": "2026-12-04T07:58:00+08:00",
    "channel": "台東基督教醫院",
    "note": "安全睡眠守則",
    "stage": "n0",
+   "thumb": "thumbs/PmXKN1reB44.jpg",
    "title": "嬰兒猝死症衛教講座",
-   "url": "https://www.youtube.com/watch?v=PmXKN1reB44",
-   "thumb": "thumbs/PmXKN1reB44.jpg"
+   "url": "https://www.youtube.com/watch?v=PmXKN1reB44"
   },
   {
    "addedAt": "2026-12-01T08:05:00+08:00",
    "channel": "臺大醫院",
    "note": "黃疸怎麼測",
    "stage": "n0",
+   "thumb": "thumbs/bqecwG-PAbQ.jpg",
    "title": "嬰兒黃疸檢測方式及種類",
-   "url": "https://www.youtube.com/watch?v=bqecwG-PAbQ",
-   "thumb": "thumbs/bqecwG-PAbQ.jpg"
+   "url": "https://www.youtube.com/watch?v=bqecwG-PAbQ"
   },
   {
    "addedAt": "2026-11-30T19:55:00+08:00",
@@ -5481,1184 +5567,1184 @@
    "channel": "黃瑽寧醫師健康講堂",
    "note": "5S安撫哭鬧",
    "stage": "n0",
+   "thumb": "thumbs/oDSSpCQlQ3g.jpg",
    "title": "寶寶無故哭不停？腸絞痛與5S安撫",
-   "url": "https://www.youtube.com/watch?v=oDSSpCQlQ3g",
-   "thumb": "thumbs/oDSSpCQlQ3g.jpg"
+   "url": "https://www.youtube.com/watch?v=oDSSpCQlQ3g"
   },
   {
    "addedAt": "2026-11-30T07:55:00+08:00",
    "channel": "儷生衛教師",
    "note": "衛教師示範安撫",
    "stage": "n0",
+   "thumb": "thumbs/pNGDK8hxZps.jpg",
    "title": "必學嬰兒5S安撫技巧",
-   "url": "https://www.youtube.com/watch?v=pNGDK8hxZps",
-   "thumb": "thumbs/pNGDK8hxZps.jpg"
+   "url": "https://www.youtube.com/watch?v=pNGDK8hxZps"
   },
   {
    "addedAt": "2026-11-29T19:55:00+08:00",
    "channel": "YouTube",
    "note": "孕期情緒怎麼照顧",
    "stage": "pre",
+   "thumb": "thumbs/-JBaJwFn5SU.jpg",
    "title": "產前憂鬱症治療要點（王心寧心理師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=-JBaJwFn5SU",
-   "thumb": "thumbs/-JBaJwFn5SU.jpg"
+   "url": "https://www.youtube.com/watch?v=-JBaJwFn5SU"
   },
   {
    "addedAt": "2026-11-29T19:55:00+08:00",
    "channel": "捷思身心醫學診所",
    "note": "認識產後憂鬱警訊",
    "stage": "n0",
+   "thumb": "thumbs/mx9NKrhkTrc.jpg",
    "title": "「產後憂鬱症」會有哪些症狀？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=mx9NKrhkTrc",
-   "thumb": "thumbs/mx9NKrhkTrc.jpg"
+   "url": "https://www.youtube.com/watch?v=mx9NKrhkTrc"
   },
   {
    "addedAt": "2026-11-29T07:55:00+08:00",
    "channel": "YouTube",
    "note": "婦產醫師談生產",
    "stage": "pre",
+   "thumb": "thumbs/2nJlTDEykHQ.jpg",
    "title": "生小孩前沒人講的事：自然產、剖腹、無痛",
-   "url": "https://www.youtube.com/watch?v=2nJlTDEykHQ",
-   "thumb": "thumbs/2nJlTDEykHQ.jpg"
+   "url": "https://www.youtube.com/watch?v=2nJlTDEykHQ"
   },
   {
    "addedAt": "2026-11-28T19:55:00+08:00",
    "channel": "YouTube",
    "note": "產後痔瘡處理",
    "stage": "n0",
+   "thumb": "thumbs/KfaKXUGWAOU.jpg",
    "title": "懷孕產後痔瘡找上門？怎麼治療",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=KfaKXUGWAOU",
-   "thumb": "thumbs/KfaKXUGWAOU.jpg"
+   "url": "https://www.youtube.com/watch?v=KfaKXUGWAOU"
   },
   {
    "addedAt": "2026-11-28T07:57:00+08:00",
    "channel": "YouTube",
    "note": "新生兒洗澡步驟",
    "stage": "n0",
+   "thumb": "thumbs/PIlEC_H1J8A.jpg",
    "title": "媽咪教室：如何幫寶寶洗澡",
-   "url": "https://www.youtube.com/watch?v=PIlEC_H1J8A",
-   "thumb": "thumbs/PIlEC_H1J8A.jpg"
+   "url": "https://www.youtube.com/watch?v=PIlEC_H1J8A"
   },
   {
    "addedAt": "2026-11-28T07:57:00+08:00",
    "channel": "東元綜合醫院",
    "note": "臍帶消毒步驟",
    "stage": "n0",
+   "thumb": "thumbs/r-WWmkUwxgE.jpg",
    "title": "臍帶護理教學",
-   "url": "https://www.youtube.com/watch?v=r-WWmkUwxgE",
-   "thumb": "thumbs/r-WWmkUwxgE.jpg"
+   "url": "https://www.youtube.com/watch?v=r-WWmkUwxgE"
   },
   {
    "addedAt": "2026-11-27T19:55:00+08:00",
    "channel": "餵愛哺乳媽媽教室",
    "note": "塞奶按摩手法",
    "stage": "n0",
+   "thumb": "thumbs/oXSYhLBNYNo.jpg",
    "title": "硬塊、塞奶別擔心！乳腺阻塞按摩通乳",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=oXSYhLBNYNo",
-   "thumb": "thumbs/oXSYhLBNYNo.jpg"
+   "url": "https://www.youtube.com/watch?v=oXSYhLBNYNo"
   },
   {
    "addedAt": "2026-11-27T07:58:00+08:00",
    "channel": "媽咪愛MamiLove",
    "note": "包巾步驟示範",
    "stage": "n0",
+   "thumb": "thumbs/JwjZ08mCw3U.jpg",
    "title": "新手爸媽必修：新生兒包巾怎麼包",
-   "url": "https://www.youtube.com/watch?v=JwjZ08mCw3U",
-   "thumb": "thumbs/JwjZ08mCw3U.jpg"
+   "url": "https://www.youtube.com/watch?v=JwjZ08mCw3U"
   },
   {
    "addedAt": "2026-11-26T19:58:00+08:00",
    "channel": "YouTube",
    "note": "半夜抽筋急救",
    "stage": "pre",
+   "thumb": "thumbs/aw7jvDLqxkM.jpg",
    "title": "孕婦抽筋怎麼辦？3大自救法",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=aw7jvDLqxkM",
-   "thumb": "thumbs/aw7jvDLqxkM.jpg"
+   "url": "https://www.youtube.com/watch?v=aw7jvDLqxkM"
   },
   {
    "addedAt": "2026-11-26T19:58:00+08:00",
    "channel": "懷孕是一件很美好的事",
    "note": "孕晚期消腫伸展",
    "stage": "pre",
+   "thumb": "thumbs/q6PnLMm5v_Q.jpg",
    "title": "孕婦瑜珈：幫助消水腫、預防抽筋",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=q6PnLMm5v_Q",
-   "thumb": "thumbs/q6PnLMm5v_Q.jpg"
+   "url": "https://www.youtube.com/watch?v=q6PnLMm5v_Q"
   },
   {
    "addedAt": "2026-11-26T07:55:00+08:00",
    "channel": "YouTube",
    "note": "產兆與出發時機",
    "stage": "pre",
+   "thumb": "thumbs/64hiZlZtxlo.jpg",
    "title": "產兆有哪些？什麼時候該出發去醫院",
-   "url": "https://www.youtube.com/watch?v=64hiZlZtxlo",
-   "thumb": "thumbs/64hiZlZtxlo.jpg"
+   "url": "https://www.youtube.com/watch?v=64hiZlZtxlo"
   },
   {
    "addedAt": "2026-11-26T07:55:00+08:00",
    "channel": "YouTube",
    "note": "孕期腹痛怎麼分辨",
    "stage": "pre",
+   "thumb": "thumbs/_ZB-EK_vRE0.jpg",
    "title": "孕期腹痛與孕期飲食（陳晟立醫師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=_ZB-EK_vRE0",
-   "thumb": "thumbs/_ZB-EK_vRE0.jpg"
+   "url": "https://www.youtube.com/watch?v=_ZB-EK_vRE0"
   },
   {
    "addedAt": "2026-11-25T19:56:00+08:00",
    "channel": "宜真醫週報",
    "note": "產後漏尿怎麼練",
    "stage": "n0",
+   "thumb": "thumbs/HNAjZpwpXaY.jpg",
    "title": "產後改善漏尿！醫師教你強化骨盆底肌",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=HNAjZpwpXaY",
-   "thumb": "thumbs/HNAjZpwpXaY.jpg"
+   "url": "https://www.youtube.com/watch?v=HNAjZpwpXaY"
   },
   {
    "addedAt": "2026-11-25T19:56:00+08:00",
    "channel": "YouTube",
    "note": "恥骨痛舒緩運動",
    "stage": "pre",
+   "thumb": "thumbs/TLcrjywLXcI.jpg",
    "title": "孕期恥骨痛，我是這樣改善（經驗分享）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=TLcrjywLXcI",
-   "thumb": "thumbs/TLcrjywLXcI.jpg"
+   "url": "https://www.youtube.com/watch?v=TLcrjywLXcI"
   },
   {
    "addedAt": "2026-11-25T07:55:00+08:00",
    "channel": "禾馨醫療",
    "note": "RSV重症與預防",
    "stage": "n0",
+   "thumb": "thumbs/HIWZ5952p0s.jpg",
    "title": "RSV病毒是什麼？嬰幼兒呼吸道魔王",
-   "url": "https://www.youtube.com/watch?v=HIWZ5952p0s",
-   "thumb": "thumbs/HIWZ5952p0s.jpg"
+   "url": "https://www.youtube.com/watch?v=HIWZ5952p0s"
   },
   {
    "addedAt": "2026-11-24T19:55:00+08:00",
    "channel": "YouTube",
    "note": "脹奶硬塊怎麼處理",
    "stage": "n0",
+   "thumb": "thumbs/zgSAXBxMgNc.jpg",
    "title": "泌乳顧問教你舒緩乳房脹痛與預防塞奶",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=zgSAXBxMgNc",
-   "thumb": "thumbs/zgSAXBxMgNc.jpg"
+   "url": "https://www.youtube.com/watch?v=zgSAXBxMgNc"
   },
   {
    "addedAt": "2026-11-24T07:55:00+08:00",
    "channel": "澄清醫院",
    "note": "小兒心臟科解說",
    "stage": "n0",
+   "thumb": "thumbs/eP0qxLXIkKs.jpg",
    "title": "避免嬰兒猝死症有訣竅",
-   "url": "https://www.youtube.com/watch?v=eP0qxLXIkKs",
-   "thumb": "thumbs/eP0qxLXIkKs.jpg"
+   "url": "https://www.youtube.com/watch?v=eP0qxLXIkKs"
   },
   {
    "addedAt": "2026-11-24T07:55:00+08:00",
    "channel": "禾馨醫療",
    "note": "安全睡眠要點",
    "stage": "n0",
+   "thumb": "thumbs/g23ypyMWEhs.jpg",
    "title": "預防嬰兒猝死症7要點",
-   "url": "https://www.youtube.com/watch?v=g23ypyMWEhs",
-   "thumb": "thumbs/g23ypyMWEhs.jpg"
+   "url": "https://www.youtube.com/watch?v=g23ypyMWEhs"
   },
   {
    "addedAt": "2026-11-23T19:55:00+08:00",
    "channel": "優迪診療間",
    "note": "認識產後憂鬱",
    "stage": "n0",
+   "thumb": "thumbs/r8Hg5YUJQbE.jpg",
    "title": "產後憂鬱高危險群與自我檢測",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=r8Hg5YUJQbE",
-   "thumb": "thumbs/r8Hg5YUJQbE.jpg"
+   "url": "https://www.youtube.com/watch?v=r8Hg5YUJQbE"
   },
   {
    "addedAt": "2026-11-23T07:58:00+08:00",
    "channel": "Gennie's奇妮孕哺",
    "note": "產房神隊友技巧",
    "stage": "pre",
+   "thumb": "thumbs/CTvBlcrprLM.jpg",
    "title": "準爸爸必看！輕鬆成為產房神隊友",
-   "url": "https://www.youtube.com/watch?v=CTvBlcrprLM",
-   "thumb": "thumbs/CTvBlcrprLM.jpg"
+   "url": "https://www.youtube.com/watch?v=CTvBlcrprLM"
   },
   {
    "addedAt": "2026-11-22T19:55:00+08:00",
    "channel": "光田中醫部",
    "note": "中醫月子調理",
    "stage": "n0",
+   "thumb": "thumbs/FeO8Gm_c2_M.jpg",
    "title": "坐月子中醫調理 助產後媽咪恢復元氣",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=FeO8Gm_c2_M",
-   "thumb": "thumbs/FeO8Gm_c2_M.jpg"
+   "url": "https://www.youtube.com/watch?v=FeO8Gm_c2_M"
   },
   {
    "addedAt": "2026-11-22T19:55:00+08:00",
    "channel": "健康2.0",
    "note": "坐月子重點",
    "stage": "n0",
+   "thumb": "thumbs/V0BFKwlruCM.jpg",
    "title": "做好月子愈活愈年輕！兩胎產後大不同",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=V0BFKwlruCM",
-   "thumb": "thumbs/V0BFKwlruCM.jpg"
+   "url": "https://www.youtube.com/watch?v=V0BFKwlruCM"
   },
   {
    "addedAt": "2026-11-22T07:58:00+08:00",
    "channel": "YouTube",
    "note": "月子中心怎麼選",
    "stage": "pre",
+   "thumb": "thumbs/3gwIk9GWKSM.jpg",
    "title": "醫師夫妻談月子中心值不值得",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=3gwIk9GWKSM",
-   "thumb": "thumbs/3gwIk9GWKSM.jpg"
+   "url": "https://www.youtube.com/watch?v=3gwIk9GWKSM"
   },
   {
    "addedAt": "2026-11-21T19:55:00+08:00",
    "channel": "YouTube",
    "note": "水腫與子癲前症",
    "stage": "pre",
+   "thumb": "thumbs/gBBbgjpoGUY.jpg",
    "title": "懷孕水腫恐傷寶寶？小心子癲前症",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=gBBbgjpoGUY",
-   "thumb": "thumbs/gBBbgjpoGUY.jpg"
+   "url": "https://www.youtube.com/watch?v=gBBbgjpoGUY"
   },
   {
    "addedAt": "2026-11-21T07:58:00+08:00",
    "channel": "YouTube",
    "note": "宮縮破水陣痛",
    "stage": "pre",
+   "thumb": "thumbs/3ZqXq3W7boQ.jpg",
    "title": "懷孕後期症狀：什麼時候要去醫院？",
-   "url": "https://www.youtube.com/watch?v=3ZqXq3W7boQ",
-   "thumb": "thumbs/3ZqXq3W7boQ.jpg"
+   "url": "https://www.youtube.com/watch?v=3ZqXq3W7boQ"
   },
   {
    "addedAt": "2026-11-21T07:58:00+08:00",
    "channel": "大愛電視",
    "note": "黃疸久未退要就醫",
    "stage": "n0",
+   "thumb": "thumbs/UfFX32NekY4.jpg",
    "title": "嬰兒黃疸10天未退應主動就醫",
-   "url": "https://www.youtube.com/watch?v=UfFX32NekY4",
-   "thumb": "thumbs/UfFX32NekY4.jpg"
+   "url": "https://www.youtube.com/watch?v=UfFX32NekY4"
   },
   {
    "addedAt": "2026-11-20T19:55:00+08:00",
    "channel": "YouTube",
    "note": "剖腹後復健",
    "stage": "n0",
+   "thumb": "thumbs/MRlu816gnhw.jpg",
    "title": "物理治療師談剖腹產後該做什麼",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=MRlu816gnhw",
-   "thumb": "thumbs/MRlu816gnhw.jpg"
+   "url": "https://www.youtube.com/watch?v=MRlu816gnhw"
   },
   {
    "addedAt": "2026-11-20T07:58:00+08:00",
    "channel": "健新醫院",
    "note": "先看產房環境",
    "stage": "pre",
+   "thumb": "thumbs/P-aVpBXf_lY.jpg",
    "title": "健新醫院 樂得兒產房開箱",
-   "url": "https://www.youtube.com/watch?v=P-aVpBXf_lY",
-   "thumb": "thumbs/P-aVpBXf_lY.jpg"
+   "url": "https://www.youtube.com/watch?v=P-aVpBXf_lY"
   },
   {
    "addedAt": "2026-11-19T19:55:00+08:00",
    "channel": "YouTube",
    "note": "脹奶冷熱敷",
    "stage": "n0",
+   "thumb": "thumbs/QOmv3mH3ok0.jpg",
    "title": "產後脹奶該冷敷還是熱敷？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=QOmv3mH3ok0",
-   "thumb": "thumbs/QOmv3mH3ok0.jpg"
+   "url": "https://www.youtube.com/watch?v=QOmv3mH3ok0"
   },
   {
    "addedAt": "2026-11-19T19:55:00+08:00",
    "channel": "宏其婦幼醫院",
    "note": "認識產後憂鬱",
    "stage": "n0",
+   "thumb": "thumbs/YbNiK3BxLSQ.jpg",
    "title": "產後憂鬱別輕忽！廖翌喬醫師解答",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=YbNiK3BxLSQ",
-   "thumb": "thumbs/YbNiK3BxLSQ.jpg"
+   "url": "https://www.youtube.com/watch?v=YbNiK3BxLSQ"
   },
   {
    "addedAt": "2026-11-19T07:58:00+08:00",
    "channel": "YouTube",
    "note": "破解催生迷思",
    "stage": "pre",
+   "thumb": "thumbs/3AfxGeVqxLY.jpg",
    "title": "【婦產科】催生真的會很痛嗎？",
-   "url": "https://www.youtube.com/watch?v=3AfxGeVqxLY",
-   "thumb": "thumbs/3AfxGeVqxLY.jpg"
+   "url": "https://www.youtube.com/watch?v=3AfxGeVqxLY"
   },
   {
    "addedAt": "2026-11-19T07:58:00+08:00",
    "channel": "YouTube",
    "note": "浴巾包寶寶步驟",
    "stage": "n0",
+   "thumb": "thumbs/TPgm0l08l-g.jpg",
    "title": "新生兒護理：浴巾包巾教學",
-   "url": "https://www.youtube.com/watch?v=TPgm0l08l-g",
-   "thumb": "thumbs/TPgm0l08l-g.jpg"
+   "url": "https://www.youtube.com/watch?v=TPgm0l08l-g"
   },
   {
    "addedAt": "2026-11-18T19:55:00+08:00",
    "channel": "陳彥廷醫師",
    "note": "無痛分娩入門",
    "stage": "pre",
+   "thumb": "thumbs/9IS3SNCqbxo.jpg",
    "title": "產痛的福音：無痛分娩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=9IS3SNCqbxo",
-   "thumb": "thumbs/9IS3SNCqbxo.jpg"
+   "url": "https://www.youtube.com/watch?v=9IS3SNCqbxo"
   },
   {
    "addedAt": "2026-11-18T19:55:00+08:00",
    "channel": "台大醫院麻醉部",
    "note": "減痛分娩流程",
    "stage": "pre",
+   "thumb": "thumbs/hEMAKqnGNm0.jpg",
    "title": "台大醫院減痛分娩衛教",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=hEMAKqnGNm0",
-   "thumb": "thumbs/hEMAKqnGNm0.jpg"
+   "url": "https://www.youtube.com/watch?v=hEMAKqnGNm0"
   },
   {
    "addedAt": "2026-11-18T07:58:00+08:00",
    "channel": "優迪診療間",
    "note": "洗澡步驟示範",
    "stage": "n0",
+   "thumb": "thumbs/XiYYU56H4RU.jpg",
    "title": "專業護理師教你新生兒沐浴",
-   "url": "https://www.youtube.com/watch?v=XiYYU56H4RU",
-   "thumb": "thumbs/XiYYU56H4RU.jpg"
+   "url": "https://www.youtube.com/watch?v=XiYYU56H4RU"
   },
   {
    "addedAt": "2026-11-18T07:58:00+08:00",
    "channel": "何信頤醫師",
    "note": "留意胎動變化",
    "stage": "pre",
+   "thumb": "thumbs/gKyb2RA_fw4.jpg",
    "title": "認識產兆04：胎動也很重要",
-   "url": "https://www.youtube.com/watch?v=gKyb2RA_fw4",
-   "thumb": "thumbs/gKyb2RA_fw4.jpg"
+   "url": "https://www.youtube.com/watch?v=gKyb2RA_fw4"
   },
   {
    "addedAt": "2026-11-17T19:58:00+08:00",
    "channel": "YouTube",
    "note": "守護母嬰身心",
    "stage": "pre",
+   "thumb": "thumbs/pIHqcfccgZ0.jpg",
    "title": "婦產科醫師談溫柔生產",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=pIHqcfccgZ0",
-   "thumb": "thumbs/pIHqcfccgZ0.jpg"
+   "url": "https://www.youtube.com/watch?v=pIHqcfccgZ0"
   },
   {
    "addedAt": "2026-11-17T07:58:00+08:00",
    "channel": "婦幼發展局",
    "note": "仰睡、不同床",
    "stage": "n0",
+   "thumb": "thumbs/iNu9G7UBw6s.jpg",
    "title": "新生兒安全睡眠5守則",
-   "url": "https://www.youtube.com/watch?v=iNu9G7UBw6s",
-   "thumb": "thumbs/iNu9G7UBw6s.jpg"
+   "url": "https://www.youtube.com/watch?v=iNu9G7UBw6s"
   },
   {
    "addedAt": "2026-11-17T07:58:00+08:00",
    "channel": "YouTube",
    "note": "趴睡風險解析",
    "stage": "n0",
+   "thumb": "thumbs/wJNODpPYZIs.jpg",
    "title": "小兒科陳木榮：可以讓寶寶趴睡嗎？",
-   "url": "https://www.youtube.com/watch?v=wJNODpPYZIs",
-   "thumb": "thumbs/wJNODpPYZIs.jpg"
+   "url": "https://www.youtube.com/watch?v=wJNODpPYZIs"
   },
   {
    "addedAt": "2026-11-16T19:58:00+08:00",
    "channel": "YouTube",
    "note": "新生兒篩檢",
    "stage": "n0",
+   "thumb": "thumbs/di94J12r-qs.jpg",
    "title": "【小兒科】新生兒要做哪些篩檢？",
-   "url": "https://www.youtube.com/watch?v=di94J12r-qs",
-   "thumb": "thumbs/di94J12r-qs.jpg"
+   "url": "https://www.youtube.com/watch?v=di94J12r-qs"
   },
   {
    "addedAt": "2026-11-16T19:58:00+08:00",
    "channel": "YouTube",
    "note": "孕期水腫",
    "stage": "pre",
+   "thumb": "thumbs/lD9GNtNFVkw.jpg",
    "title": "改善孕期水腫 中醫師來解答",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=lD9GNtNFVkw",
-   "thumb": "thumbs/lD9GNtNFVkw.jpg"
+   "url": "https://www.youtube.com/watch?v=lD9GNtNFVkw"
   },
   {
    "addedAt": "2026-11-16T07:55:00+08:00",
    "channel": "媽咪愛MamiLove",
    "note": "拍嗝姿勢示範",
    "stage": "n0",
+   "thumb": "thumbs/2gUfQgt83tY.jpg",
    "title": "新手爸媽必修：怎麼幫新生兒拍嗝",
-   "url": "https://www.youtube.com/watch?v=2gUfQgt83tY",
-   "thumb": "thumbs/2gUfQgt83tY.jpg"
+   "url": "https://www.youtube.com/watch?v=2gUfQgt83tY"
   },
   {
    "addedAt": "2026-11-15T19:55:00+08:00",
    "channel": "媽媽餵",
    "note": "束腹帶使用時機",
    "stage": "n0",
+   "thumb": "thumbs/5P42qT2bIqU.jpg",
    "title": "產後束腹帶怎麼用？誰需要用？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=5P42qT2bIqU",
-   "thumb": "thumbs/5P42qT2bIqU.jpg"
+   "url": "https://www.youtube.com/watch?v=5P42qT2bIqU"
   },
   {
    "addedAt": "2026-11-15T19:55:00+08:00",
    "channel": "YouTube",
    "note": "產前會陰按摩",
    "stage": "pre",
+   "thumb": "thumbs/BIwj5FpSmMg.jpg",
    "title": "會陰按摩，助產師怎麼教？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=BIwj5FpSmMg",
-   "thumb": "thumbs/BIwj5FpSmMg.jpg"
+   "url": "https://www.youtube.com/watch?v=BIwj5FpSmMg"
   },
   {
    "addedAt": "2026-11-15T08:00:00+08:00",
    "channel": "澄清綜合醫院中港分院",
    "note": "嗆奶急救觀念",
    "stage": "n0",
+   "thumb": "thumbs/JqP1JCJhQ4w.jpg",
    "title": "小兒科醫師：溢奶、嗆奶怎麼辦？",
-   "url": "https://www.youtube.com/watch?v=JqP1JCJhQ4w",
-   "thumb": "thumbs/JqP1JCJhQ4w.jpg"
+   "url": "https://www.youtube.com/watch?v=JqP1JCJhQ4w"
   },
   {
    "addedAt": "2026-11-15T08:00:00+08:00",
    "channel": "黃瑽寧",
    "note": "溢奶原因與處理",
    "stage": "n0",
+   "thumb": "thumbs/_DXoOcGFIk4.jpg",
    "title": "新生寶寶溢奶問題一次解決（短版）",
-   "url": "https://www.youtube.com/watch?v=_DXoOcGFIk4",
-   "thumb": "thumbs/_DXoOcGFIk4.jpg"
+   "url": "https://www.youtube.com/watch?v=_DXoOcGFIk4"
   },
   {
    "addedAt": "2026-11-14T19:54:00+08:00",
    "channel": "黃瑽寧醫師",
    "note": "塞奶不是拼命按摩",
    "stage": "n0",
+   "thumb": "thumbs/tuDdSHhgoYc.jpg",
    "title": "母乳脹痛、塞奶、乳腺炎自救全解析",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=tuDdSHhgoYc",
-   "thumb": "thumbs/tuDdSHhgoYc.jpg"
+   "url": "https://www.youtube.com/watch?v=tuDdSHhgoYc"
   },
   {
    "addedAt": "2026-11-14T19:54:00+08:00",
    "channel": "禾馨醫療",
    "note": "產後憂鬱與身體變化",
    "stage": "n0",
+   "thumb": "thumbs/za8M-xScXno.jpg",
    "title": "產後恢復QA：產後憂鬱如何評估",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=za8M-xScXno",
-   "thumb": "thumbs/za8M-xScXno.jpg"
+   "url": "https://www.youtube.com/watch?v=za8M-xScXno"
   },
   {
    "addedAt": "2026-11-14T07:58:00+08:00",
    "channel": "YouTube",
    "note": "包巾步驟示範",
    "stage": "n0",
+   "thumb": "thumbs/UF56NkUytKk.jpg",
    "title": "專業護理長教你包包巾",
-   "url": "https://www.youtube.com/watch?v=UF56NkUytKk",
-   "thumb": "thumbs/UF56NkUytKk.jpg"
+   "url": "https://www.youtube.com/watch?v=UF56NkUytKk"
   },
   {
    "addedAt": "2026-11-14T07:58:00+08:00",
    "channel": "如意產後護理之家",
    "note": "洗澡後用浴巾包寶寶",
    "stage": "n0",
+   "thumb": "thumbs/cJZHqhNIVHw.jpg",
    "title": "新生兒照護教學：浴巾包巾",
-   "url": "https://www.youtube.com/watch?v=cJZHqhNIVHw",
-   "thumb": "thumbs/cJZHqhNIVHw.jpg"
+   "url": "https://www.youtube.com/watch?v=cJZHqhNIVHw"
   },
   {
    "addedAt": "2026-11-13T19:54:00+08:00",
    "channel": "成大醫院",
    "note": "黃疸與膽道閉鎖",
    "stage": "n0",
+   "thumb": "thumbs/QRE81qxHe0M.jpg",
    "title": "小時候黃真的不是黃嗎？小心膽道閉鎖",
-   "url": "https://www.youtube.com/watch?v=QRE81qxHe0M",
-   "thumb": "thumbs/QRE81qxHe0M.jpg"
+   "url": "https://www.youtube.com/watch?v=QRE81qxHe0M"
   },
   {
    "addedAt": "2026-11-13T19:54:00+08:00",
    "channel": "媽咪學苑",
    "note": "剖腹傷口照護",
    "stage": "n0",
+   "thumb": "thumbs/oJzCOon61r4.jpg",
    "title": "剖腹產傷口該如何照護？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=oJzCOon61r4",
-   "thumb": "thumbs/oJzCOon61r4.jpg"
+   "url": "https://www.youtube.com/watch?v=oJzCOon61r4"
   },
   {
    "addedAt": "2026-11-13T07:56:00+08:00",
    "channel": "黃瑽寧醫師健康講堂",
    "note": "嫩嬰常見疑問",
    "stage": "n0",
+   "thumb": "thumbs/3D1w_XFkx3I.jpg",
    "title": "小嬰兒常見問題特輯：錯過喝奶、腸絞痛、睡覺亂揮",
-   "url": "https://www.youtube.com/watch?v=3D1w_XFkx3I",
-   "thumb": "thumbs/3D1w_XFkx3I.jpg"
+   "url": "https://www.youtube.com/watch?v=3D1w_XFkx3I"
   },
   {
    "addedAt": "2026-11-12T19:55:00+08:00",
    "channel": "YouTube",
    "note": "抽筋水腫舒緩",
    "stage": "pre",
+   "thumb": "thumbs/_0N28jtDczw.jpg",
    "title": "產前產後護理教室：預防及紓緩下肢不適",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=_0N28jtDczw",
-   "thumb": "thumbs/_0N28jtDczw.jpg"
+   "url": "https://www.youtube.com/watch?v=_0N28jtDczw"
   },
   {
    "addedAt": "2026-11-12T19:55:00+08:00",
    "channel": "YouTube",
    "note": "初乳手擠技巧",
    "stage": "n0",
+   "thumb": "thumbs/bMsEmYy7aYk.jpg",
    "title": "護理長的手擠奶實作教學",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=bMsEmYy7aYk",
-   "thumb": "thumbs/bMsEmYy7aYk.jpg"
+   "url": "https://www.youtube.com/watch?v=bMsEmYy7aYk"
   },
   {
    "addedAt": "2026-11-12T08:00:00+08:00",
    "channel": "YouTube",
    "note": "拍嗝技巧示範",
    "stage": "n0",
+   "thumb": "thumbs/LLrtGbe5qec.jpg",
    "title": "幫寶寶拍打嗝的密技（馬偕護理師傳授）",
-   "url": "https://www.youtube.com/watch?v=LLrtGbe5qec",
-   "thumb": "thumbs/LLrtGbe5qec.jpg"
+   "url": "https://www.youtube.com/watch?v=LLrtGbe5qec"
   },
   {
    "addedAt": "2026-11-12T08:00:00+08:00",
    "channel": "YouTube",
    "note": "無痛分娩不分時段",
    "stage": "pre",
+   "thumb": "thumbs/qU87nbGjz7I.jpg",
    "title": "麻醉科醫師半夜也會來打無痛分娩",
-   "url": "https://www.youtube.com/watch?v=qU87nbGjz7I",
-   "thumb": "thumbs/qU87nbGjz7I.jpg"
+   "url": "https://www.youtube.com/watch?v=qU87nbGjz7I"
   },
   {
    "addedAt": "2026-11-11T19:58:00+08:00",
    "channel": "BeautyMama",
    "note": "爸爸也能學的按摩",
    "stage": "pre",
+   "thumb": "thumbs/GPYVTUPxue4.jpg",
    "title": "新手父母必學孕婦按摩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=GPYVTUPxue4",
-   "thumb": "thumbs/GPYVTUPxue4.jpg"
+   "url": "https://www.youtube.com/watch?v=GPYVTUPxue4"
   },
   {
    "addedAt": "2026-11-11T19:58:00+08:00",
    "channel": "YouTube",
    "note": "認識產後憂鬱",
    "stage": "n0",
+   "thumb": "thumbs/q1nFvxgHAxA.jpg",
    "title": "媽媽辛苦了：瞭解產前產後憂鬱",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=q1nFvxgHAxA",
-   "thumb": "thumbs/q1nFvxgHAxA.jpg"
+   "url": "https://www.youtube.com/watch?v=q1nFvxgHAxA"
   },
   {
    "addedAt": "2026-11-11T07:58:00+08:00",
    "channel": "國泰產後護理之家",
    "note": "寶寶洗澡步驟",
    "stage": "n0",
+   "thumb": "thumbs/RQKI8H4uBu4.jpg",
    "title": "護理師教你幫寶寶洗澡",
-   "url": "https://www.youtube.com/watch?v=RQKI8H4uBu4",
-   "thumb": "thumbs/RQKI8H4uBu4.jpg"
+   "url": "https://www.youtube.com/watch?v=RQKI8H4uBu4"
   },
   {
    "addedAt": "2026-11-11T07:58:00+08:00",
    "channel": "YouTube",
    "note": "沐浴加臍帶護理",
    "stage": "n0",
+   "thumb": "thumbs/Y1lfSujHhsU.jpg",
    "title": "護理師教您新生兒沐浴與臍帶護理",
-   "url": "https://www.youtube.com/watch?v=Y1lfSujHhsU",
-   "thumb": "thumbs/Y1lfSujHhsU.jpg"
+   "url": "https://www.youtube.com/watch?v=Y1lfSujHhsU"
   },
   {
    "addedAt": "2026-11-10T19:58:00+08:00",
    "channel": "YouTube",
    "note": "幫老婆按腿消腫",
    "stage": "pre",
+   "thumb": "thumbs/NaYi1G_z_WE.jpg",
    "title": "懷孕腳好腫，水腫自救按摩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=NaYi1G_z_WE",
-   "thumb": "thumbs/NaYi1G_z_WE.jpg"
+   "url": "https://www.youtube.com/watch?v=NaYi1G_z_WE"
   },
   {
    "addedAt": "2026-11-10T19:58:00+08:00",
    "channel": "YouTube",
    "note": "產後消腫觀念",
    "stage": "n0",
+   "thumb": "thumbs/W3IbaiVQHP0.jpg",
    "title": "產後水腫嚴重怎麼辦？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=W3IbaiVQHP0",
-   "thumb": "thumbs/W3IbaiVQHP0.jpg"
+   "url": "https://www.youtube.com/watch?v=W3IbaiVQHP0"
   },
   {
    "addedAt": "2026-11-10T07:56:00+08:00",
    "channel": "何信頤醫師",
    "note": "落紅不等於馬上生",
    "stage": "pre",
+   "thumb": "thumbs/E2fCDWO5-cY.jpg",
    "title": "認識產兆：三大產兆之落紅",
-   "url": "https://www.youtube.com/watch?v=E2fCDWO5-cY",
-   "thumb": "thumbs/E2fCDWO5-cY.jpg"
+   "url": "https://www.youtube.com/watch?v=E2fCDWO5-cY"
   },
   {
    "addedAt": "2026-11-10T07:56:00+08:00",
    "channel": "黃瑽寧醫師",
    "note": "黃疸觀察與迷思",
    "stage": "n0",
+   "thumb": "thumbs/hWSkUpSZQ3w.jpg",
    "title": "新生兒黃疸怎麼看？偏方一次闢謠",
-   "url": "https://www.youtube.com/watch?v=hWSkUpSZQ3w",
-   "thumb": "thumbs/hWSkUpSZQ3w.jpg"
+   "url": "https://www.youtube.com/watch?v=hWSkUpSZQ3w"
   },
   {
    "addedAt": "2026-11-09T19:58:00+08:00",
    "channel": "禾馨醫療",
    "note": "脹奶硬塊怎麼舒緩",
    "stage": "n0",
+   "thumb": "thumbs/NndgwWLsAqg.jpg",
    "title": "石頭奶自救：按摩疏通與正確冷敷",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=NndgwWLsAqg",
-   "thumb": "thumbs/NndgwWLsAqg.jpg"
+   "url": "https://www.youtube.com/watch?v=NndgwWLsAqg"
   },
   {
    "addedAt": "2026-11-09T07:55:00+08:00",
    "channel": "禾馨醫療",
    "note": "出院就要用汽座",
    "stage": "pre",
+   "thumb": "thumbs/1ntqUeqe6Co.jpg",
    "title": "新生兒安全座椅須知：從出院那刻起",
-   "url": "https://www.youtube.com/watch?v=1ntqUeqe6Co",
-   "thumb": "thumbs/1ntqUeqe6Co.jpg"
+   "url": "https://www.youtube.com/watch?v=1ntqUeqe6Co"
   },
   {
    "addedAt": "2026-11-08T19:55:00+08:00",
    "channel": "嬰兒與母親",
    "note": "產後束腹帶綁法",
    "stage": "n0",
+   "thumb": "thumbs/4Iu-5XZDaWI.jpg",
    "title": "束腹帶怎麼用？正確綁法輕鬆學",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=4Iu-5XZDaWI",
-   "thumb": "thumbs/4Iu-5XZDaWI.jpg"
+   "url": "https://www.youtube.com/watch?v=4Iu-5XZDaWI"
   },
   {
    "addedAt": "2026-11-08T19:55:00+08:00",
    "channel": "宏其婦幼醫院",
    "note": "孕婦睡姿調整",
    "stage": "pre",
+   "thumb": "thumbs/yet1zI3NdaI.jpg",
    "title": "懷孕怎麼睡？側睡時機與睡姿調整",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=yet1zI3NdaI",
-   "thumb": "thumbs/yet1zI3NdaI.jpg"
+   "url": "https://www.youtube.com/watch?v=yet1zI3NdaI"
   },
   {
    "addedAt": "2026-11-08T07:58:00+08:00",
    "channel": "嘉義基督教醫院",
    "note": "待產住院全流程",
    "stage": "pre",
+   "thumb": "thumbs/JPtBq4Pd4qc.jpg",
    "title": "自然生產待產住院過程與產兆",
-   "url": "https://www.youtube.com/watch?v=JPtBq4Pd4qc",
-   "thumb": "thumbs/JPtBq4Pd4qc.jpg"
+   "url": "https://www.youtube.com/watch?v=JPtBq4Pd4qc"
   },
   {
    "addedAt": "2026-11-08T07:58:00+08:00",
    "channel": "何信頤醫師",
    "note": "真假陣痛怎麼分",
    "stage": "pre",
+   "thumb": "thumbs/kBlbLsXoO-s.jpg",
    "title": "認識產兆：三大產兆之陣痛",
-   "url": "https://www.youtube.com/watch?v=kBlbLsXoO-s",
-   "thumb": "thumbs/kBlbLsXoO-s.jpg"
+   "url": "https://www.youtube.com/watch?v=kBlbLsXoO-s"
   },
   {
    "addedAt": "2026-11-07T19:58:00+08:00",
    "channel": "馬偕紀念醫院",
    "note": "減痛分娩快問快答",
    "stage": "pre",
+   "thumb": "thumbs/1OxM1ui6cTk.jpg",
    "title": "減痛分娩真的完全不痛嗎？對寶寶有影響嗎？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=1OxM1ui6cTk",
-   "thumb": "thumbs/1OxM1ui6cTk.jpg"
+   "url": "https://www.youtube.com/watch?v=1OxM1ui6cTk"
   },
   {
    "addedAt": "2026-11-07T07:53:38+08:00",
    "channel": "黃瑽寧醫師的暢所育言",
    "note": "小兒科醫師談爸爸角色",
    "stage": "pre",
+   "thumb": "thumbs/DbfQvd1unq4.jpg",
    "title": "新手爸爸的育兒挑戰（黃瑽寧 × Sunny營養師）",
-   "url": "https://www.youtube.com/watch?v=DbfQvd1unq4",
-   "thumb": "thumbs/DbfQvd1unq4.jpg"
+   "url": "https://www.youtube.com/watch?v=DbfQvd1unq4"
   },
   {
    "addedAt": "2026-11-07T07:53:38+08:00",
    "channel": "嬰兒與母親",
    "note": "新手爸爸育兒關卡",
    "stage": "n0",
+   "thumb": "thumbs/laR-OlY_7Xc.jpg",
    "title": "新手爸爸打怪啦！育兒關卡這樣破",
-   "url": "https://www.youtube.com/watch?v=laR-OlY_7Xc",
-   "thumb": "thumbs/laR-OlY_7Xc.jpg"
+   "url": "https://www.youtube.com/watch?v=laR-OlY_7Xc"
   },
   {
    "addedAt": "2026-11-06T19:56:00+08:00",
    "channel": "心之悅翎",
    "note": "學幫老婆按腳",
    "stage": "pre",
+   "thumb": "thumbs/P2Yahzs2JHw.jpg",
    "title": "孕婦／產後腳水腫按摩（孕產婦物理治療師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=P2Yahzs2JHw",
-   "thumb": "thumbs/P2Yahzs2JHw.jpg"
+   "url": "https://www.youtube.com/watch?v=P2Yahzs2JHw"
   },
   {
    "addedAt": "2026-11-06T19:56:00+08:00",
    "channel": "懷孕是一件很美好的事",
    "note": "在家舒緩水腫",
    "stage": "pre",
+   "thumb": "thumbs/spISIlcko2Q.jpg",
    "title": "孕婦水腫好痛苦？物理治療師教在家消腫",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=spISIlcko2Q",
-   "thumb": "thumbs/spISIlcko2Q.jpg"
+   "url": "https://www.youtube.com/watch?v=spISIlcko2Q"
   },
   {
    "addedAt": "2026-11-06T07:55:00+08:00",
    "channel": "T-Talk 台兒說",
    "note": "催生時機判斷",
    "stage": "pre",
+   "thumb": "thumbs/vKgfSUpyG2Y.jpg",
    "title": "什麼情況需要或可以催生？（陳彥廷醫師）",
-   "url": "https://www.youtube.com/watch?v=vKgfSUpyG2Y",
-   "thumb": "thumbs/vKgfSUpyG2Y.jpg"
+   "url": "https://www.youtube.com/watch?v=vKgfSUpyG2Y"
   },
   {
    "addedAt": "2026-11-06T07:55:00+08:00",
    "channel": "產科酷吏王培中",
    "note": "過預產期怎麼辦",
    "stage": "pre",
+   "thumb": "thumbs/wsk56EKYVVo.jpg",
    "title": "超過預產期的產科處置：要不要引產催生？",
-   "url": "https://www.youtube.com/watch?v=wsk56EKYVVo",
-   "thumb": "thumbs/wsk56EKYVVo.jpg"
+   "url": "https://www.youtube.com/watch?v=wsk56EKYVVo"
   },
   {
    "addedAt": "2026-11-05T19:55:00+08:00",
    "channel": "YouTube",
    "note": "心理師談產後憂鬱",
    "stage": "n0",
+   "thumb": "thumbs/-bf29Xbop98.jpg",
    "title": "走出產後憂鬱（吳姿瑩諮商心理師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=-bf29Xbop98",
-   "thumb": "thumbs/-bf29Xbop98.jpg"
+   "url": "https://www.youtube.com/watch?v=-bf29Xbop98"
   },
   {
    "addedAt": "2026-11-05T19:55:00+08:00",
    "channel": "媽咪愛MamiLove",
    "note": "看惡露知復原",
    "stage": "n0",
+   "thumb": "thumbs/4vQL8RlnnH8.jpg",
    "title": "產後復原指標：觀察惡露",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=4vQL8RlnnH8",
-   "thumb": "thumbs/4vQL8RlnnH8.jpg"
+   "url": "https://www.youtube.com/watch?v=4vQL8RlnnH8"
   },
   {
    "addedAt": "2026-11-05T07:56:00+08:00",
    "channel": "YouTube",
    "note": "新生兒照護攻略",
    "stage": "n0",
+   "thumb": "thumbs/DSwv25Di6N4.jpg",
    "title": "新生兒日常照護：換尿布、洗澡、穿衣、剪指甲",
-   "url": "https://www.youtube.com/watch?v=DSwv25Di6N4",
-   "thumb": "thumbs/DSwv25Di6N4.jpg"
+   "url": "https://www.youtube.com/watch?v=DSwv25Di6N4"
   },
   {
    "addedAt": "2026-11-05T07:56:00+08:00",
    "channel": "育禾婦幼中心",
    "note": "催生時機與影響",
    "stage": "pre",
+   "thumb": "thumbs/LJjSjhjmgOs.jpg",
    "title": "幾週該催生？催生會影響寶寶嗎？",
-   "url": "https://www.youtube.com/watch?v=LJjSjhjmgOs",
-   "thumb": "thumbs/LJjSjhjmgOs.jpg"
+   "url": "https://www.youtube.com/watch?v=LJjSjhjmgOs"
   },
   {
    "addedAt": "2026-11-04T19:54:00+08:00",
    "channel": "YouTube",
    "note": "認識產前憂鬱徵兆",
    "stage": "pre",
+   "thumb": "thumbs/4PVpkjAr2WQ.jpg",
    "title": "產前憂鬱症徵兆（王心寧心理師）",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=4PVpkjAr2WQ",
-   "thumb": "thumbs/4PVpkjAr2WQ.jpg"
+   "url": "https://www.youtube.com/watch?v=4PVpkjAr2WQ"
   },
   {
    "addedAt": "2026-11-04T19:54:00+08:00",
    "channel": "優迪診療間",
    "note": "塞奶自救與預防",
    "stage": "n0",
+   "thumb": "thumbs/sFuY1l4LN7w.jpg",
    "title": "塞奶、石頭奶、乳腺炎：居家急救與預防",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=sFuY1l4LN7w",
-   "thumb": "thumbs/sFuY1l4LN7w.jpg"
+   "url": "https://www.youtube.com/watch?v=sFuY1l4LN7w"
   },
   {
    "addedAt": "2026-11-04T07:56:00+08:00",
    "channel": "新竹馬偕",
    "note": "分辨產兆症狀",
    "stage": "pre",
+   "thumb": "thumbs/8NsVi75DA-o.jpg",
    "title": "哪些症狀代表快要生了？分辨產兆",
-   "url": "https://www.youtube.com/watch?v=8NsVi75DA-o",
-   "thumb": "thumbs/8NsVi75DA-o.jpg"
+   "url": "https://www.youtube.com/watch?v=8NsVi75DA-o"
   },
   {
    "addedAt": "2026-11-04T07:56:00+08:00",
    "channel": "何信頤醫師",
    "note": "退貨與急產",
    "stage": "pre",
+   "thumb": "thumbs/jmDjVSy0T3w.jpg",
    "title": "認識產兆：「退貨」與「急產」",
-   "url": "https://www.youtube.com/watch?v=jmDjVSy0T3w",
-   "thumb": "thumbs/jmDjVSy0T3w.jpg"
+   "url": "https://www.youtube.com/watch?v=jmDjVSy0T3w"
   },
   {
    "addedAt": "2026-11-03T19:55:30+08:00",
    "channel": "優迪診療間",
    "note": "孕晚期不適舒緩",
    "stage": "pre",
+   "thumb": "thumbs/01uQIc2GOMY.jpg",
    "title": "懷孕後期腰痠背痛睡不好怎麼舒緩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=01uQIc2GOMY",
-   "thumb": "thumbs/01uQIc2GOMY.jpg"
+   "url": "https://www.youtube.com/watch?v=01uQIc2GOMY"
   },
   {
    "addedAt": "2026-11-03T19:55:30+08:00",
    "channel": "禾馨醫療",
    "note": "月中入住清單",
    "stage": "pre",
+   "thumb": "thumbs/A1q1FSBwejM.jpg",
    "title": "月中入住懶人包：必備用品與須知",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=A1q1FSBwejM",
-   "thumb": "thumbs/A1q1FSBwejM.jpg"
+   "url": "https://www.youtube.com/watch?v=A1q1FSBwejM"
   },
   {
    "addedAt": "2026-11-03T07:54:11+08:00",
    "channel": "史丹利愛分享",
    "note": "爸爸真實陪產紀錄",
    "stage": "pre",
+   "thumb": "thumbs/9lTClM_xbr8.jpg",
    "title": "產房陪產全記錄 VLOG#09",
-   "url": "https://www.youtube.com/watch?v=9lTClM_xbr8",
-   "thumb": "thumbs/9lTClM_xbr8.jpg"
+   "url": "https://www.youtube.com/watch?v=9lTClM_xbr8"
   },
   {
    "addedAt": "2026-11-03T07:54:11+08:00",
    "channel": "若瑟醫院",
    "note": "護理長解說黃疸",
    "stage": "n0",
+   "thumb": "thumbs/fcj6XpQ0PFk.jpg",
    "title": "新生兒黃疸怎麼辦？照光治療與居家觀察重點",
-   "url": "https://www.youtube.com/watch?v=fcj6XpQ0PFk",
-   "thumb": "thumbs/fcj6XpQ0PFk.jpg"
+   "url": "https://www.youtube.com/watch?v=fcj6XpQ0PFk"
   },
   {
    "addedAt": "2026-11-02T19:55:00+08:00",
    "channel": "懷孕是一件很美好的事",
    "note": "在家幫老婆按摩",
    "stage": "pre",
+   "thumb": "thumbs/8xPiyouqFxM.jpg",
    "title": "孕婦居家按摩：舒緩壓力、水腫、腰酸背痛",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=8xPiyouqFxM",
-   "thumb": "thumbs/8xPiyouqFxM.jpg"
+   "url": "https://www.youtube.com/watch?v=8xPiyouqFxM"
   },
   {
    "addedAt": "2026-11-02T19:55:00+08:00",
    "channel": "YouTube",
    "note": "老公家人必看",
    "stage": "n0",
+   "thumb": "thumbs/OP9kz0Cah-o.jpg",
    "title": "面對產後憂鬱的 6 個經驗分享",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=OP9kz0Cah-o",
-   "thumb": "thumbs/OP9kz0Cah-o.jpg"
+   "url": "https://www.youtube.com/watch?v=OP9kz0Cah-o"
   },
   {
    "addedAt": "2026-11-02T07:58:00+08:00",
    "channel": "原住民族電視台",
    "note": "爸爸假別規定",
    "stage": "pre",
+   "thumb": "thumbs/B6a3_AxUf9g.jpg",
    "title": "有薪產檢假、陪產檢及陪產假增為 7 天",
-   "url": "https://www.youtube.com/watch?v=B6a3_AxUf9g",
-   "thumb": "thumbs/B6a3_AxUf9g.jpg"
+   "url": "https://www.youtube.com/watch?v=B6a3_AxUf9g"
   },
   {
    "addedAt": "2026-11-02T07:58:00+08:00",
    "channel": "黃瑽寧醫師健康講堂",
    "note": "夜哭夜奶應對",
    "stage": "n0",
+   "thumb": "thumbs/C9HvUR1ifxc.jpg",
    "title": "孩子半夜一直哭鬧討奶怎麼辦？",
-   "url": "https://www.youtube.com/watch?v=C9HvUR1ifxc",
-   "thumb": "thumbs/C9HvUR1ifxc.jpg"
+   "url": "https://www.youtube.com/watch?v=C9HvUR1ifxc"
   },
   {
    "addedAt": "2026-11-01T20:00:00+08:00",
    "channel": "宏其婦幼醫院",
    "note": "孕期水腫怎麼緩解",
    "stage": "pre",
+   "thumb": "thumbs/M16bpoL3nvg.jpg",
    "title": "孕期水腫紓緩方法，喝水要減量嗎？",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=M16bpoL3nvg",
-   "thumb": "thumbs/M16bpoL3nvg.jpg"
+   "url": "https://www.youtube.com/watch?v=M16bpoL3nvg"
   },
   {
    "addedAt": "2026-11-01T20:00:00+08:00",
    "channel": "慈心產後護理之家",
    "note": "洗澡＋臍帶護理",
    "stage": "n0",
+   "thumb": "thumbs/TIJMlGn9mvI.jpg",
    "title": "寶寶沐浴教學：新生兒洗澡與臍帶護理",
-   "url": "https://www.youtube.com/watch?v=TIJMlGn9mvI",
-   "thumb": "thumbs/TIJMlGn9mvI.jpg"
+   "url": "https://www.youtube.com/watch?v=TIJMlGn9mvI"
   },
   {
    "addedAt": "2026-11-01T08:05:00+08:00",
    "channel": "YouTube",
    "note": "護理師視角清單",
    "stage": "pre",
+   "thumb": "thumbs/7gcmtdxRNEY.jpg",
    "title": "護理師媽媽的待產包必備清單",
-   "url": "https://www.youtube.com/watch?v=7gcmtdxRNEY",
-   "thumb": "thumbs/7gcmtdxRNEY.jpg"
+   "url": "https://www.youtube.com/watch?v=7gcmtdxRNEY"
   },
   {
    "addedAt": "2026-11-01T08:05:00+08:00",
    "channel": "賴聊聊",
    "note": "爸爸視角待產包",
    "stage": "pre",
+   "thumb": "thumbs/B5alrKk74H4.jpg",
    "title": "小賴當爸爸：待產包必備清單",
-   "url": "https://www.youtube.com/watch?v=B5alrKk74H4",
-   "thumb": "thumbs/B5alrKk74H4.jpg"
+   "url": "https://www.youtube.com/watch?v=B5alrKk74H4"
   },
   {
    "addedAt": "2026-10-31T19:56:00+08:00",
    "channel": "嬰兒與母親",
    "note": "塞奶按摩舒緩",
    "stage": "n0",
+   "thumb": "thumbs/lktUcya4e14.jpg",
    "title": "塞奶、乳腺阻塞的正確按摩舒緩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=lktUcya4e14",
-   "thumb": "thumbs/lktUcya4e14.jpg"
+   "url": "https://www.youtube.com/watch?v=lktUcya4e14"
   },
   {
    "addedAt": "2026-10-31T19:56:00+08:00",
    "channel": "嘉基醫院",
    "note": "包巾正確步驟",
    "stage": "n0",
+   "thumb": "thumbs/vW4Z3R_SSaY.jpg",
    "title": "新生兒包巾怎麼包？醫師教正確步驟",
-   "url": "https://www.youtube.com/watch?v=vW4Z3R_SSaY",
-   "thumb": "thumbs/vW4Z3R_SSaY.jpg"
+   "url": "https://www.youtube.com/watch?v=vW4Z3R_SSaY"
   },
   {
    "addedAt": "2026-10-31T07:58:00+08:00",
    "channel": "木生爸媽教室",
    "note": "落紅破水陣痛",
    "stage": "pre",
+   "thumb": "thumbs/FCSJJ9iifsQ.jpg",
    "title": "什麼時候要去醫院？3大產兆全解析",
-   "url": "https://www.youtube.com/watch?v=FCSJJ9iifsQ",
-   "thumb": "thumbs/FCSJJ9iifsQ.jpg"
+   "url": "https://www.youtube.com/watch?v=FCSJJ9iifsQ"
   },
   {
    "addedAt": "2026-10-31T07:58:00+08:00",
    "channel": "YouTube",
    "note": "認識產兆",
    "stage": "pre",
+   "thumb": "thumbs/whi9ha6yNl0.jpg",
    "title": "五大產兆，產科醫師一次解",
-   "url": "https://www.youtube.com/watch?v=whi9ha6yNl0",
-   "thumb": "thumbs/whi9ha6yNl0.jpg"
+   "url": "https://www.youtube.com/watch?v=whi9ha6yNl0"
   },
   {
    "addedAt": "2026-10-30T20:05:00+08:00",
    "channel": "黃瑽寧醫師健康講堂",
    "note": "學會怎麼和她溝通",
    "stage": "n0",
+   "thumb": "thumbs/7VOD2cD4hpY.jpg",
    "title": "產後憂鬱不是單一因素，正確溝通才能紓解",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=7VOD2cD4hpY",
-   "thumb": "thumbs/7VOD2cD4hpY.jpg"
+   "url": "https://www.youtube.com/watch?v=7VOD2cD4hpY"
   },
   {
    "addedAt": "2026-10-30T20:05:00+08:00",
    "channel": "禾馨醫療",
    "note": "拍嗝兩招學起來",
    "stage": "n0",
+   "thumb": "thumbs/FpMi2ee-qvs.jpg",
    "title": "2種幫寶寶拍嗝的方法與要點",
-   "url": "https://www.youtube.com/watch?v=FpMi2ee-qvs",
-   "thumb": "thumbs/FpMi2ee-qvs.jpg"
+   "url": "https://www.youtube.com/watch?v=FpMi2ee-qvs"
   },
   {
    "addedAt": "2026-10-30T07:58:00+08:00",
    "channel": "黃瑽寧",
    "note": "減痛分娩全解析",
    "stage": "pre",
+   "thumb": "thumbs/U70eqyW4nR8.jpg",
    "title": "減痛分娩有用嗎？時機、副作用一次問",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=U70eqyW4nR8",
-   "thumb": "thumbs/U70eqyW4nR8.jpg"
+   "url": "https://www.youtube.com/watch?v=U70eqyW4nR8"
   },
   {
    "addedAt": "2026-10-30T07:58:00+08:00",
    "channel": "禾馨醫療",
    "note": "出院回家必看",
    "stage": "n0",
+   "thumb": "thumbs/tFXaWyt_MOs.jpg",
    "title": "新生兒出院照護指南：臍帶、紅臀、黃疸",
-   "url": "https://www.youtube.com/watch?v=tFXaWyt_MOs",
-   "thumb": "thumbs/tFXaWyt_MOs.jpg"
+   "url": "https://www.youtube.com/watch?v=tFXaWyt_MOs"
   },
   {
    "addedAt": "2026-10-29T20:00:00+08:00",
    "channel": "菡生婦幼診所",
    "note": "會陰傷口清潔照護",
    "stage": "n0",
+   "thumb": "thumbs/Ei7FxbJ9yTI.jpg",
    "title": "自然產媽咪必看：會陰傷口照護",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=Ei7FxbJ9yTI",
-   "thumb": "thumbs/Ei7FxbJ9yTI.jpg"
+   "url": "https://www.youtube.com/watch?v=Ei7FxbJ9yTI"
   },
   {
    "addedAt": "2026-10-29T07:58:00+08:00",
    "channel": "陽明交大醫院",
    "note": "認識新生兒黃疸",
    "stage": "n0",
+   "thumb": "thumbs/CgQaXh6F8WE.jpg",
    "title": "健康要你知：新生兒黃疸",
-   "url": "https://www.youtube.com/watch?v=CgQaXh6F8WE",
-   "thumb": "thumbs/CgQaXh6F8WE.jpg"
+   "url": "https://www.youtube.com/watch?v=CgQaXh6F8WE"
   },
   {
    "addedAt": "2026-10-29T07:58:00+08:00",
    "channel": "YouTube",
    "note": "目測黃疸與照護",
    "stage": "n0",
+   "thumb": "thumbs/zA-noQ6JqYA.jpg",
    "title": "新生兒黃疸退不掉？醫師教你目測判斷",
-   "url": "https://www.youtube.com/watch?v=zA-noQ6JqYA",
-   "thumb": "thumbs/zA-noQ6JqYA.jpg"
+   "url": "https://www.youtube.com/watch?v=zA-noQ6JqYA"
   },
   {
    "addedAt": "2026-10-28T19:55:00+08:00",
    "channel": "YouTube",
    "note": "術後傷口清潔要點",
    "stage": "n0",
+   "thumb": "thumbs/-fz6E1JsyuY.jpg",
    "title": "剖腹產傷口照護篇",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=-fz6E1JsyuY",
-   "thumb": "thumbs/-fz6E1JsyuY.jpg"
+   "url": "https://www.youtube.com/watch?v=-fz6E1JsyuY"
   },
   {
    "addedAt": "2026-10-28T19:55:00+08:00",
    "channel": "陳彥廷醫師",
    "note": "剖腹傷口與疤痕照護",
    "stage": "n0",
+   "thumb": "thumbs/x9sq2bmPRDc.jpg",
    "title": "蟹足腫與剖腹產的傷口照顧",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=x9sq2bmPRDc",
-   "thumb": "thumbs/x9sq2bmPRDc.jpg"
+   "url": "https://www.youtube.com/watch?v=x9sq2bmPRDc"
   },
   {
    "addedAt": "2026-10-28T15:40:06+08:00",
    "channel": "YouTube",
    "note": "幫她按摩腰背",
    "stage": "pre",
+   "thumb": "thumbs/Qeqoo7IBSs4.jpg",
    "title": "孕婦腰酸背痛，老公按摩呵護",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=Qeqoo7IBSs4",
-   "thumb": "thumbs/Qeqoo7IBSs4.jpg"
+   "url": "https://www.youtube.com/watch?v=Qeqoo7IBSs4"
   },
   {
    "addedAt": "2026-10-28T15:40:05+08:00",
    "channel": "YouTube",
    "note": "腳水腫按摩",
    "stage": "pre",
+   "thumb": "thumbs/AU5u8v9oKkM.jpg",
    "title": "緩解孕期腳水腫按摩法",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=AU5u8v9oKkM",
-   "thumb": "thumbs/AU5u8v9oKkM.jpg"
+   "url": "https://www.youtube.com/watch?v=AU5u8v9oKkM"
   },
   {
    "addedAt": "2026-10-28T15:40:04+08:00",
    "channel": "YouTube",
    "note": "陪產減痛",
    "stage": "pre",
+   "thumb": "thumbs/MFdgN8suuzc.jpg",
    "title": "分娩減痛：拉梅茲呼吸法及按摩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=MFdgN8suuzc",
-   "thumb": "thumbs/MFdgN8suuzc.jpg"
+   "url": "https://www.youtube.com/watch?v=MFdgN8suuzc"
   },
   {
    "addedAt": "2026-10-28T15:40:03+08:00",
    "channel": "YouTube",
    "note": "陣痛時幫她壓",
    "stage": "pre",
+   "thumb": "thumbs/v0c69JNQY3I.jpg",
    "title": "薦骨加壓按摩（Counter Pressure）產前準備",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=v0c69JNQY3I",
-   "thumb": "thumbs/v0c69JNQY3I.jpg"
+   "url": "https://www.youtube.com/watch?v=v0c69JNQY3I"
   },
   {
    "addedAt": "2026-10-28T15:40:02+08:00",
    "channel": "宏其婦幼醫院",
    "note": "脹奶舒緩",
    "stage": "n0",
+   "thumb": "thumbs/jD1qhO-EpcQ.jpg",
    "title": "產後脹奶怎麼辦？護理人員教乳房按摩",
    "topic": "mom",
-   "url": "https://www.youtube.com/watch?v=jD1qhO-EpcQ",
-   "thumb": "thumbs/jD1qhO-EpcQ.jpg"
+   "url": "https://www.youtube.com/watch?v=jD1qhO-EpcQ"
   },
   {
    "addedAt": "2026-10-28T15:21:09+08:00",
    "channel": "YouTube",
    "note": "陪產入門",
    "stage": "pre",
+   "thumb": "thumbs/wGVFK-qpzr0.jpg",
    "title": "神隊友陪產必做三件事",
-   "url": "https://www.youtube.com/watch?v=wGVFK-qpzr0",
-   "thumb": "thumbs/wGVFK-qpzr0.jpg"
+   "url": "https://www.youtube.com/watch?v=wGVFK-qpzr0"
   },
   {
    "addedAt": "2026-10-28T15:21:08+08:00",
    "channel": "feat. 林禹宏醫師",
    "note": "醫師講解",
    "stage": "pre",
+   "thumb": "thumbs/XjzFkqSh79A.jpg",
    "title": "【孕期神隊友】待產包該準備什麼？無痛分娩和急產要知道的事",
-   "url": "https://www.youtube.com/watch?v=XjzFkqSh79A",
-   "thumb": "thumbs/XjzFkqSh79A.jpg"
+   "url": "https://www.youtube.com/watch?v=XjzFkqSh79A"
   },
   {
    "addedAt": "2026-10-28T15:21:07+08:00",
    "channel": "YouTube",
    "note": "何時該出發去醫院",
    "stage": "pre",
+   "thumb": "thumbs/hDOu1ehQZzQ.jpg",
    "title": "認識生產前的徵兆：落紅、子宮頸開始變化",
-   "url": "https://www.youtube.com/watch?v=hDOu1ehQZzQ",
-   "thumb": "thumbs/hDOu1ehQZzQ.jpg"
+   "url": "https://www.youtube.com/watch?v=hDOu1ehQZzQ"
   },
   {
    "addedAt": "2026-10-28T15:21:06+08:00",
    "channel": "禾馨醫療",
    "note": "先看看產房現場",
    "stage": "pre",
+   "thumb": "thumbs/msVefQm16y0.jpg",
    "title": "陪產爸爸真實反應大公開（父親節特輯）",
-   "url": "https://www.youtube.com/watch?v=msVefQm16y0",
-   "thumb": "thumbs/msVefQm16y0.jpg"
+   "url": "https://www.youtube.com/watch?v=msVefQm16y0"
   },
   {
    "addedAt": "2026-10-28T15:21:05+08:00",
    "channel": "YouTube",
    "note": "洗澡教學",
    "stage": "n0",
+   "thumb": "thumbs/Bjsgiwg0lwo.jpg",
    "title": "嬰兒室護理師手把手教您正確新生兒沐浴",
-   "url": "https://www.youtube.com/watch?v=Bjsgiwg0lwo",
-   "thumb": "thumbs/Bjsgiwg0lwo.jpg"
+   "url": "https://www.youtube.com/watch?v=Bjsgiwg0lwo"
   },
   {
    "addedAt": "2026-10-28T15:21:04+08:00",
    "channel": "YouTube",
    "note": "臍帶護理",
    "stage": "n0",
+   "thumb": "thumbs/fjyxC-gaEQo.jpg",
    "title": "新生兒沐浴及臍帶消毒技巧",
-   "url": "https://www.youtube.com/watch?v=fjyxC-gaEQo",
-   "thumb": "thumbs/fjyxC-gaEQo.jpg"
+   "url": "https://www.youtube.com/watch?v=fjyxC-gaEQo"
   },
   {
    "addedAt": "2026-10-28T15:21:03+08:00",
    "channel": "黃瑽寧醫師健康講堂",
    "note": "安全睡眠",
    "stage": "n0",
+   "thumb": "thumbs/gGb1WPAfXPE.jpg",
    "title": "新生兒趴睡恐窒息！頭型重要還是命重要？",
-   "url": "https://www.youtube.com/watch?v=gGb1WPAfXPE",
-   "thumb": "thumbs/gGb1WPAfXPE.jpg"
+   "url": "https://www.youtube.com/watch?v=gGb1WPAfXPE"
   }
  ]
 }
