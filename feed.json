@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-19 07:55",
+ "updatedAt": "2026-12-19 19:57",
  "threads": [
+  {
+   "addedAt": "2026-12-19T19:56:00+08:00",
+   "author": "_cao0610",
+   "stage": "n0",
+   "summary": "家有兩個月大嬰兒，爸爸卻確診A型流感，媽媽苦惱怎麼隔離照顧。",
+   "url": "https://www.threads.com/@_cao0610/post/DQ5nqtME3Uh",
+   "why": "冬天流感季，爸爸先打疫苗、生病就戴口罩分房。"
+  },
+  {
+   "addedAt": "2026-12-19T19:56:00+08:00",
+   "author": "psy_dr_erin",
+   "stage": "n0",
+   "summary": "精神科醫師介紹愛丁堡產後憂鬱量表：10分以上要追蹤，13分以上建議就醫。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@psy_dr_erin/post/C_-twIcyVbW",
+   "why": "月中或回診時陪老婆做量表，分數高就陪她就醫。"
+  },
+  {
+   "addedAt": "2026-12-19T19:56:00+08:00",
+   "author": "baomei.lee",
+   "stage": "n0",
+   "summary": "媽媽倒數離開月子中心，捨不得又擔心回家後沒有護理師可以求助。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@baomei.lee/post/DDws2IKzPc1",
+   "why": "出月中前先排好夜間分工，讓老婆知道有你接手。"
+  },
   {
    "addedAt": "2026-12-19T07:56:00+08:00",
    "author": "uglypig0512",
@@ -4355,6 +4381,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-19T19:56:00+08:00",
+   "stage": "n0",
+   "summary": "親子板媽媽分享入住產後護理之家的心得（上篇）。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/254833012",
+   "why": "了解月中日常，探視時知道老婆需要什麼。"
+  },
+  {
    "addedAt": "2026-12-18T19:54:00+08:00",
    "stage": "n0",
    "summary": "分享北榮生產病房體驗與剖腹產術後照顧。",
@@ -5456,6 +5490,16 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-19T19:56:00+08:00",
+   "channel": "黃瑽寧醫師的暢所育言",
+   "note": "產後夫妻相處",
+   "stage": "n0",
+   "thumb": "thumbs/SdBkkRuPhds.jpg",
+   "title": "產後夫妻如何重建關係？（黃瑽寧醫師 ft. 許書華醫師）",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=SdBkkRuPhds"
+  },
   {
    "addedAt": "2026-12-19T07:56:00+08:00",
    "channel": "達特543",
