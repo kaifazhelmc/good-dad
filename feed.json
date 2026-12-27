@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-27 07:55",
+ "updatedAt": "2026-12-27 19:55",
  "threads": [
+  {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "author": "ynsuper",
+   "stage": "n0",
+   "summary": "整理實證：哺乳期飲食重在均衡多樣，沒有特定發奶食物，也不必刻意忌口。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@ynsuper/post/DOKQvw2kpa3",
+   "why": "幫老婆備餐，蛋白質與海鮮蔬果都要有。"
+  },
+  {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "author": "rebecca_l.2020",
+   "stage": "n0",
+   "summary": "中醫師媽媽分享坐月子只喝溫熱水，米酒水並非古籍規定，生化湯也只建議產後短期喝。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@rebecca_l.2020/post/DYPj5C2Gf6R",
+   "why": "長輩堅持米酒水時，可拿來溫和溝通。"
+  },
+  {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "author": "zerachou0306",
+   "stage": "n0",
+   "summary": "判斷該加奶量的三個信號：幾餐秒喝光、間隔明顯縮短、遇上猛長期。",
+   "url": "https://www.threads.com/@zerachou0306/post/Dba-Iv8k0ph",
+   "why": "泡奶時多留意，寶寶喝不夠就小量加碼。"
+  },
   {
    "addedAt": "2026-12-27T07:55:00+08:00",
    "author": "xxpsaviexx",
@@ -4748,6 +4774,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "stage": "pre",
+   "summary": "親子板媽媽分享入住產後護理之家的詳細心得。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/240965932",
+   "why": "比較月子中心時可參考過來人的實際感受。"
+  },
+  {
    "addedAt": "2026-12-27T07:55:00+08:00",
    "stage": "pre",
    "summary": "媽媽分享2026年在新竹臺大竹北生醫院區生第二胎的經驗。",
@@ -5921,6 +5955,26 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "channel": "黃瑽寧",
+   "note": "產後掉髮怎麼判斷",
+   "stage": "n0",
+   "thumb": "thumbs/Neuu1R9GPH0.jpg",
+   "title": "產後掉髮太嚴重？皮膚科醫師教你判斷（黃瑽寧 ft. 徐常捷）",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=Neuu1R9GPH0"
+  },
+  {
+   "addedAt": "2026-12-27T19:55:00+08:00",
+   "channel": "YouTube",
+   "note": "哺乳期飲食重點",
+   "stage": "n0",
+   "thumb": "thumbs/SId7FitqMY8.jpg",
+   "title": "餵母奶怎麼補充營養？（黃芷昕營養師）",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=SId7FitqMY8"
+  },
   {
    "addedAt": "2026-12-27T07:55:00+08:00",
    "channel": "黃瑽寧醫師健康講堂",
