@@ -1,6 +1,41 @@
 {
- "updatedAt": "2026-12-28 07:54",
+ "updatedAt": "2026-12-28 19:55",
  "threads": [
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "author": "dr.growthup",
+   "stage": "n0",
+   "summary": "醫師整理嬰兒第一年每月增重參考，約4–6個月體重翻倍、1歲約三倍。",
+   "url": "https://www.threads.com/@dr.growthup/post/DCPTHewTvEU",
+   "why": "記錄阿布體重時有個大概的參考值。"
+  },
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "author": "urogynecologist_drhsieh",
+   "stage": "n0",
+   "summary": "婦女泌尿科醫師整理掛號指南：產後咳嗽打噴嚏漏尿、反覆感染該看婦女泌尿科。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@urogynecologist_drhsieh/post/DSmARz5EUzl",
+   "why": "老婆產後漏尿別笑她，陪她掛對科別。"
+  },
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "author": "meimi_ibclc",
+   "stage": "n0",
+   "summary": "泌乳顧問解惑：脹痛時冷敷消腫，餵奶前稍溫敷助流動，溫度以媽媽舒服為準。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@meimi_ibclc/post/DVs4ZQcEwm0",
+   "why": "幫老婆備好冷熱毛巾，問她哪種溫度舒服。"
+  },
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "author": "tel7260678",
+   "stage": "pre",
+   "summary": "依美國CDC指引：克流感孕期可用，疑似流感宜48小時內就醫治療。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@tel7260678/post/Dc-8oFtk2td",
+   "why": "流感季老婆發燒別硬撐，盡快陪她就醫。"
+  },
   {
    "addedAt": "2026-12-28T07:55:00+08:00",
    "author": "ginnybaby.zzz",
@@ -4806,6 +4841,14 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "stage": "pre",
+   "summary": "媽媽分享在新竹國泰生產、月子餐與月中的經驗。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/258721624",
+   "why": "看媽媽視角的產後安排，想想自己能補什麼。"
+  },
+  {
    "addedAt": "2026-12-27T19:55:00+08:00",
    "stage": "pre",
    "summary": "親子板媽媽分享入住產後護理之家的詳細心得。",
@@ -5987,6 +6030,26 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "channel": "YouTube",
+   "note": "塞奶舒緩步驟",
+   "stage": "n0",
+   "thumb": "thumbs/5ec5-RTv6s0.jpg",
+   "title": "石頭奶怎麼辦？護理師教塞奶自救",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=5ec5-RTv6s0"
+  },
+  {
+   "addedAt": "2026-12-28T19:55:00+08:00",
+   "channel": "MC保健室",
+   "note": "會陰傷口舒緩",
+   "stage": "n0",
+   "thumb": "thumbs/I4Gja4evC1A.jpg",
+   "title": "產後骨盆底訓練3招＋舒緩會陰撕裂痛",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=I4Gja4evC1A"
+  },
   {
    "addedAt": "2026-12-28T07:55:00+08:00",
    "channel": "媽咪愛",
