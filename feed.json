@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-29 07:55",
+ "updatedAt": "2026-12-29 19:55",
  "threads": [
+  {
+   "addedAt": "2026-12-29T19:55:00+08:00",
+   "author": "_ying_1019",
+   "stage": "n0",
+   "summary": "過來人說明產後腰痠多來自鬆弛素未代謝完加上育兒姿勢，並非無痛分娩造成。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@_ying_1019/post/DH3EGPfvpXg",
+   "why": "多接手抱寶寶、換尿布，減輕老婆腰背負擔。"
+  },
+  {
+   "addedAt": "2026-12-29T19:55:00+08:00",
+   "author": "ynsuper",
+   "stage": "n0",
+   "summary": "婦產科醫師整理文獻：洗頭洗澡、冰飲、滑手機無證據傷身，重點是均衡飲食與適度活動。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@ynsuper/post/DPaUquoCXm8",
+   "why": "長輩禁忌讓老婆不舒服時，你可以幫她說話。"
+  },
+  {
+   "addedAt": "2026-12-29T19:55:00+08:00",
+   "author": "shamimami_nene",
+   "stage": "n0",
+   "summary": "乳房變軟不代表奶不夠，常是哺乳進入供需穩定期；看吞嚥聲與濕尿布數判斷。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@shamimami_nene/post/DW1WImXiUqm",
+   "why": "老婆擔心奶量時，陪她一起數尿布安心。"
+  },
   {
    "addedAt": "2026-12-29T07:55:00+08:00",
    "author": "drbigflower",
@@ -4865,6 +4892,13 @@
  ],
  "dcard": [
   {
+   "addedAt": "2026-12-29T19:55:00+08:00",
+   "stage": "n0",
+   "summary": "新手媽媽在親子板提問新生兒該怎麼照顧。",
+   "url": "https://www.dcard.tw/f/parentchild/p/254027073",
+   "why": "看留言區過來人的回答，補足照顧盲點。"
+  },
+  {
    "addedAt": "2026-12-28T19:55:00+08:00",
    "stage": "pre",
    "summary": "媽媽分享在新竹國泰生產、月子餐與月中的經驗。",
@@ -6054,6 +6088,16 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2026-12-29T19:55:00+08:00",
+   "channel": "中視新聞",
+   "note": "月子洗頭有條件",
+   "stage": "n0",
+   "thumb": "thumbs/3GvKtJaONNA.jpg",
+   "title": "坐月子不能洗頭？醫師解析打破禁忌的條件",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=3GvKtJaONNA"
+  },
   {
    "addedAt": "2026-12-29T07:55:00+08:00",
    "channel": "台北新聞",
