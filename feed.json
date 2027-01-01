@@ -1,6 +1,32 @@
 {
- "updatedAt": "2027-01-01 07:55",
+ "updatedAt": "2027-01-01 19:55",
  "threads": [
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "author": "genesispt1353",
+   "stage": "n0",
+   "summary": "物理治療師提醒腹直肌多在產後數月自行恢復，手推收不回，有症狀再找合格醫療人員。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@genesispt1353/post/DFaNsfkPHM2",
+   "why": "老婆想花大錢收肚前，先陪她問專業"
+  },
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "author": "dr.tinnitus_vertigo",
+   "stage": "n0",
+   "summary": "醫師整理嬰兒鼻塞非藥物舒緩：食鹽水滴鼻、適度吸鼻、加濕，並提醒別自行餵感冒藥。",
+   "url": "https://www.threads.com/@dr.tinnitus_vertigo/post/DSurl_kk60C",
+   "why": "寶寶鼻塞睡不好時，爸爸照步驟處理最安全"
+  },
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "author": "lovebabyfloat2015",
+   "stage": "n0",
+   "summary": "解釋乳頭混淆其實是寶寶偏好奶瓶的快流速，建議親餵穩定後再引入奶瓶或奶嘴。",
+   "topic": "mom",
+   "url": "https://www.threads.com/@lovebabyfloat2015/post/DTkMjz6EiQ6",
+   "why": "親餵初期別急著幫忙拿奶瓶，先問老婆規劃"
+  },
   {
    "addedAt": "2027-01-01T07:54:00+08:00",
    "author": "ginnybaby.zzz",
@@ -5058,6 +5084,29 @@
  ],
  "dcard": [
   {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "stage": "pre",
+   "summary": "媽媽分享後悔生產前沒先知道的事。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/255281073",
+   "why": "產前先看，知道老婆可能會遇到什麼"
+  },
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "stage": "n0",
+   "summary": "親子板分享舒緩孩子鼻塞的方法。",
+   "url": "https://www.dcard.tw/f/parentchild/p/257822623",
+   "why": "寶寶鼻塞時多一個參考做法"
+  },
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "stage": "n0",
+   "summary": "媽媽談選擇不餵母奶而感到愧疚。",
+   "topic": "mom",
+   "url": "https://www.dcard.tw/f/parentchild/p/258129617",
+   "why": "餵什麼都支持老婆，別讓她背罪惡感"
+  },
+  {
    "addedAt": "2026-12-31T19:55:00+08:00",
    "stage": "n0",
    "summary": "媽媽分享產後掉髮一年後長回來，以及補鐵飲食與頭皮保養心得。",
@@ -6277,6 +6326,25 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "channel": "YouTube",
+   "note": "清鼻屎技巧",
+   "stage": "n0",
+   "thumb": "thumbs/2T5CQnoZnKk.jpg",
+   "title": "如何清理新生兒鼻屎？新手爸媽學起來",
+   "url": "https://www.youtube.com/watch?v=2T5CQnoZnKk"
+  },
+  {
+   "addedAt": "2027-01-01T19:55:00+08:00",
+   "channel": "YouTube",
+   "note": "認識腹直肌分離",
+   "stage": "n0",
+   "thumb": "thumbs/9YlXiWvByC0.jpg",
+   "title": "產後腹直肌分離｜張瑋庭醫師",
+   "topic": "mom",
+   "url": "https://www.youtube.com/watch?v=9YlXiWvByC0"
+  },
   {
    "addedAt": "2027-01-01T07:54:00+08:00",
    "channel": "優迪診療間",
