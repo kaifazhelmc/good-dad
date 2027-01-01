@@ -1,6 +1,30 @@
 {
- "updatedAt": "2027-01-01 19:55",
+ "updatedAt": "2027-01-02 07:58",
  "threads": [
+  {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "author": "ginnybaby.zzz",
+   "stage": "n0",
+   "summary": "整理新生兒看似奇怪其實正常的現象：嘴唇吸吮水泡、稀便、常打噴嚏、脫皮、呼吸忽快忽慢。",
+   "url": "https://www.threads.com/@ginnybaby.zzz/post/DGj2LDozrec",
+   "why": "先知道哪些正常，半夜才不會慌著抱去急診。"
+  },
+  {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "author": "lovebabyfloat2015",
+   "stage": "n0",
+   "summary": "整理0–1歲公費疫苗時程與常見副作用，打完觀察30分鐘、留意發燒，注射處別揉。",
+   "url": "https://www.threads.com/@lovebabyfloat2015/post/DS49Ja1kvR4",
+   "why": "B肝出生就打，疫苗後的照顧爸爸可以全包。"
+  },
+  {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "author": "dingbaby_ig",
+   "stage": "pre",
+   "summary": "婦幼護理人員提醒：假性宮縮坐下或躺著休息會緩解，休息後沒改善甚至加劇就直接就醫。",
+   "url": "https://www.threads.com/@dingbaby_ig/post/DTuNNZrkQVu",
+   "why": "老婆肚子一直硬，先讓她休息觀察，不退就出發。"
+  },
   {
    "addedAt": "2027-01-01T19:55:00+08:00",
    "author": "genesispt1353",
@@ -5084,6 +5108,13 @@
  ],
  "dcard": [
   {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "stage": "n0",
+   "summary": "新手媽媽在親子板討論遇到異膚寶寶怎麼辦。",
+   "url": "https://www.dcard.tw/f/parentchild/p/261201811",
+   "why": "寶寶皮膚紅癢不退，先看看過來人怎麼處理。"
+  },
+  {
    "addedAt": "2027-01-01T19:55:00+08:00",
    "stage": "pre",
    "summary": "媽媽分享後悔生產前沒先知道的事。",
@@ -6326,6 +6357,24 @@
   }
  ],
  "videos": [
+  {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "channel": "YouTube",
+   "note": "口水疹異膚照護",
+   "stage": "n0",
+   "thumb": "thumbs/bTL5YDNslNc.jpg",
+   "title": "黃瑽寧醫師：0-6歲寶寶皮膚問題照顧要點",
+   "url": "https://www.youtube.com/watch?v=bTL5YDNslNc"
+  },
+  {
+   "addedAt": "2027-01-02T07:55:00+08:00",
+   "channel": "媽媽寶寶MomTV",
+   "note": "皮膚科醫師解說",
+   "stage": "n0",
+   "thumb": "thumbs/pwlvV1q-6ns.jpg",
+   "title": "新生兒最常見皮膚問題，如何照護？",
+   "url": "https://www.youtube.com/watch?v=pwlvV1q-6ns"
+  },
   {
    "addedAt": "2027-01-01T19:55:00+08:00",
    "channel": "YouTube",
